@@ -137,8 +137,11 @@ def build(path, status, accessed):
         experiences = rest.split("\n## 7.", 1)[1] if "\n## 7." in rest else None
     else:
         return False
+    # The box that tools/disclaimer.py puts at the top (Telegram, "report an error",
+    # "suggest an idea" buttons) is not part of the page's content: skip it.
+    scan = re.sub(r"<!-- disclaimer:start -->.*?<!-- disclaimer:end -->", "", body, flags=re.S)
     links, labels = [], {}
-    for label, url in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", body):
+    for label, url in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", scan):
         if url not in labels:
             links.append(url)
             labels[url] = label
