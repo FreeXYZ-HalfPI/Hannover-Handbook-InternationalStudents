@@ -62,12 +62,12 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [Studentenwerk Hannover – First steps](https://www.studentenwerk-hannover.de/en/international-students/first-steps-in-germany) | Studentenwerk Hannover | 2026-11-10 | ✅ Opened |
-| 2 | [European Commission – Your Europe: Bank accounts](https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/bank-accounts-eu/index_en.htm) | European Union | 2026-11-10 | ✅ Opened |
-| 3 | [LUH – Entry and Residence](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 4 | [Payment Accounts Act § 31 ZKG](https://www.gesetze-im-internet.de/zkg/__31.html) | Federal Ministry of Justice (law text) | 2026-11-08 | ✅ Opened |
-| 5 | [bafin.de](https://www.bafin.de/EN/Homepage/homepage_node.html) | BaFin | 2026-11-10 | ✅ Opened |
-| 6 | [Zoll – Cash](https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/Cash/cash_node.html) | German Customs | 2026-11-10 | ✅ Opened |
+| 1 | [Studentenwerk Hannover – First steps](https://www.studentenwerk-hannover.de/en/international-students/first-steps-in-germany) | Studentenwerk Hannover | 2026-11-28 | ✅ Opened |
+| 2 | [European Commission – Your Europe: Bank accounts](https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/bank-accounts-eu/index_en.htm) | European Union | 2026-11-28 | ✅ Opened |
+| 3 | [LUH – Entry and Residence](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 4 | [Payment Accounts Act § 31 ZKG](https://www.gesetze-im-internet.de/zkg/__31.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
+| 5 | [bafin.de](https://www.bafin.de/EN/Homepage/homepage_node.html) | BaFin | 2026-11-28 | ✅ Opened |
+| 6 | [Zoll – Cash](https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/Cash/cash_node.html) | German Customs | 2026-11-28 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

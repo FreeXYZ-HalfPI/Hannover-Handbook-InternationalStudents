@@ -5,6 +5,13 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## 2026-11-28 — v1.2.0: link refresh and contributors
+
+- **Links re-checked:** 344 links; 339 answered 200 when the access dates were refreshed (68 pages). Five did not: `esn.org/sections`, `goethe.de/en/spr/ueb.html` and `116117-termine.de` block automated requests (403), `github.com/signup` (403) and the LinkedIn page (999); open them in a browser. Five other links that showed "no connection" in the first run (asta-hannover.de semesterticket, two auswaertiges-amt.de pages, a bamf.de page, BGB § 540) answered 200 when retried.
+- **[CONTRIBUTORS.md](CONTRIBUTORS.md) added** and linked from the README; the README now shows v1.2.0 (it still said v1.0.0 although v1.1.1 was published).
+- **Versioning:** [SemVer](https://semver.org) — first number for a change of structure or licence, second for new sections or features, third for small fixes. The version matches the Persian handbook's v1.2.0.
+- Search index rebuilt.
+
 ## 2026-11-15 — New look, official sources, reviewers and honest dates
 
 - **Page 54:** a "First week: do these 5 things first" box now opens the checklist (the same five tasks as the "First week" list on that page, each linked to its page); the "Where do I start?" button on the start page leads here.

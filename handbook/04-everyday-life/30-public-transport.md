@@ -62,13 +62,13 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-11-10 | ✅ Opened |
-| 2 | [AStA – Semester ticket hardship fund rules (PDF)](https://staff.asta-hannover.de/beta/assets/SemTicketAusfall_Ordnung.pdf) | AStA Hannover | 2026-11-10 | ✅ Opened |
-| 3 | [AStA – Semester ticket (English)](https://www.asta-hannover.de/en/semester-ticket) | AStA Hannover | 2026-11-10 | ✅ Opened (the former address returned 404) |
-| 4 | [AStA – Hardship fund portal](https://staff.asta-hannover.de/) | AStA Hannover | 2026-11-10 | ✅ Opened |
-| 5 | [uestra.de](https://www.uestra.de/) | ÜSTRA / GVH | 2026-11-10 | ✅ Opened |
-| 6 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 7 | [AStA – Bike workshop](https://www.asta-hannover.de/angebote-beratung/fahrradwerkstaette) | AStA Hannover | 2026-11-10 | ✅ Opened |
+| 1 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-11-28 | ✅ Opened |
+| 2 | [AStA – Semester ticket hardship fund rules (PDF)](https://staff.asta-hannover.de/beta/assets/SemTicketAusfall_Ordnung.pdf) | AStA Hannover | 2026-11-28 | ✅ Opened |
+| 3 | [AStA – Semester ticket (English)](https://www.asta-hannover.de/en/semester-ticket) | AStA Hannover | 2026-11-28 | ✅ Opened (the former address returned 404) |
+| 4 | [AStA – Hardship fund portal](https://staff.asta-hannover.de/) | AStA Hannover | 2026-11-28 | ✅ Opened |
+| 5 | [uestra.de](https://www.uestra.de/) | ÜSTRA / GVH | 2026-11-28 | ✅ Opened |
+| 6 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 7 | [AStA – Bike workshop](https://www.asta-hannover.de/angebote-beratung/fahrradwerkstaette) | AStA Hannover | 2026-11-28 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

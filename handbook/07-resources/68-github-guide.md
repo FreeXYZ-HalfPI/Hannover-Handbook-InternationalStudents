@@ -107,11 +107,11 @@ Every link on this page was checked on the access date; the result is in the las
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
 | 1 | [github.com/signup](https://github.com/signup) | github.com | 2026-10-26 | ⚠️ Blocks automated checks — open in a browser |
-| 2 | [GitHub Docs – Creating an account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) | docs.github.com | 2026-11-10 | ✅ Opened |
-| 3 | [Issues tab of the repository](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/issues) | github.com | 2026-11-10 | ✅ Opened |
-| 4 | [choose a template](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/issues/new/choose) | github.com | 2026-11-10 | ✅ Opened |
-| 5 | [GitHub Docs – Creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) | docs.github.com | 2026-11-10 | ✅ Opened |
-| 6 | [GitHub Docs – Editing files](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files) | docs.github.com | 2026-11-10 | ✅ Opened |
+| 2 | [GitHub Docs – Creating an account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) | docs.github.com | 2026-11-28 | ✅ Opened |
+| 3 | [Issues tab of the repository](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/issues) | github.com | 2026-11-28 | ✅ Opened |
+| 4 | [choose a template](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/issues/new/choose) | github.com | 2026-11-28 | ✅ Opened |
+| 5 | [GitHub Docs – Creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) | docs.github.com | 2026-11-28 | ✅ Opened |
+| 6 | [GitHub Docs – Editing files](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files) | docs.github.com | 2026-11-28 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 
