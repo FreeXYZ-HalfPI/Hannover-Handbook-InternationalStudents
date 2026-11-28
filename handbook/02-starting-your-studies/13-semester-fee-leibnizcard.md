@@ -76,13 +76,13 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 2 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 3 | [LUH – Study costs](https://www.uni-hannover.de/studium/finanzierung-foerderung/studienkosten) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 4 | [photo.idm.uni-hannover.de](https://photo.idm.uni-hannover.de/en/students/) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 5 | [QIS portal](https://qis.verwaltung.uni-hannover.de/) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
-| 6 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-11-10 | ✅ Opened |
-| 7 | [ServiceCenter](https://www.uni-hannover.de/en/studium/beratung-hilfe/servicecenter) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
+| 1 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 2 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 3 | [LUH – Study costs](https://www.uni-hannover.de/studium/finanzierung-foerderung/studienkosten) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 4 | [photo.idm.uni-hannover.de](https://photo.idm.uni-hannover.de/en/students/) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 5 | [QIS portal](https://qis.verwaltung.uni-hannover.de/) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 6 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-11-28 | ✅ Opened |
+| 7 | [ServiceCenter](https://www.uni-hannover.de/en/studium/beratung-hilfe/servicecenter) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

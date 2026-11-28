@@ -74,12 +74,12 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [§ 56 AufenthV](https://www.gesetze-im-internet.de/aufenthv/__56.html) | Federal Ministry of Justice (law text) | 2026-11-10 | ✅ Opened |
-| 2 | [Federal Foreign Office – Missions of other states in Germany](https://www.auswaertiges-amt.de/de/reiseundsicherheit/vertretungen-anderer-staaten) | Federal Foreign Office | 2026-11-10 | ✅ Opened |
-| 3 | [justiz-dolmetscher.de](https://www.justiz-dolmetscher.de/) | justiz-dolmetscher.de | 2026-11-10 | ✅ Opened |
-| 4 | [Federal Foreign Office – German missions abroad](https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/deutsche-auslandsvertretungen/03-webseitenav) | Federal Foreign Office | 2026-11-10 | ✅ Opened |
-| 5 | [ZAB – Statement of comparability](https://zab.kmk.org/de/zeugnisbewertung/antrag) | KMK / ZAB | 2026-11-10 | ✅ Opened |
-| 6 | [LUH – Certification office](https://www.uni-hannover.de/universitaet/campus-stadt/beglaubigungsstelle) | Leibniz University Hannover | 2026-11-10 | ✅ Opened |
+| 1 | [§ 56 AufenthV](https://www.gesetze-im-internet.de/aufenthv/__56.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
+| 2 | [Federal Foreign Office – Missions of other states in Germany](https://www.auswaertiges-amt.de/de/reiseundsicherheit/vertretungen-anderer-staaten) | Federal Foreign Office | 2026-11-28 | ✅ Opened |
+| 3 | [justiz-dolmetscher.de](https://www.justiz-dolmetscher.de/) | justiz-dolmetscher.de | 2026-11-28 | ✅ Opened |
+| 4 | [Federal Foreign Office – German missions abroad](https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/deutsche-auslandsvertretungen/03-webseitenav) | Federal Foreign Office | 2026-11-28 | ✅ Opened |
+| 5 | [ZAB – Statement of comparability](https://zab.kmk.org/de/zeugnisbewertung/antrag) | KMK / ZAB | 2026-11-28 | ✅ Opened |
+| 6 | [LUH – Certification office](https://www.uni-hannover.de/universitaet/campus-stadt/beglaubigungsstelle) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

@@ -12,7 +12,7 @@ A practical, step-by-step handbook in English for **international students from 
 
 🌍 **Rules for your nationality:** [Section 8](handbook/08-by-nationality/README.md)
 
-🏷️ **Latest release (PDF):** [v1.0.0](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases/latest)
+🏷️ **Latest release (PDF):** [v1.2.0](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases/latest)
 
 📄 **PDF:** [pdf/Hannover-Handbook-International-Students.pdf](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases/latest/download/Hannover-Handbook-International-Students.pdf)
 
@@ -72,6 +72,7 @@ Everyone can help: correct a figure or deadline, report a broken link, add a per
 | `tools/build_search.py` | Rebuilds `search/search-index.js` from both handbooks (the sibling repository is included when it is checked out next to this one) |
 | `tools/search.py` | The same search in the terminal: `python3 tools/search.py residence permit` |
 | `handbook/images/` | Diagrams used in the handbook (SVG) |
+| `CONTRIBUTORS.md` | Who has contributed |
 | `TEMPLATE.md` | Template for new pages |
 
 ```bash
@@ -87,6 +88,10 @@ python3 tools/build_pdf.py
 This handbook is an English, nationality-neutral adaptation of the Persian-language [Hannover Handbook — ISL](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-ISL) by the Iranian Students Association of Leibniz University Hannover (ISL). Content specific to Iran and Iranian students was removed, all other pages were translated and updated, and a new section on nationality-specific needs was added.
 
 ## License — Copyleft 🄯
+
+## Contributors
+
+Thank you to everyone who has written, fixed and reviewed pages — see [CONTRIBUTORS.md](CONTRIBUTORS.md). Versions follow [Semantic Versioning](https://semver.org) (`vMAJOR.MINOR.PATCH`); every change is listed in [CHANGELOG.md](CHANGELOG.md).
 
 **Copyleft 🄯 2026 Iranian Student Association of Leibniz University Hannover (ISL) — Iranische Studierendenvereinigung der Leibniz Universität Hannover (ISL) — and contributors.**
 
