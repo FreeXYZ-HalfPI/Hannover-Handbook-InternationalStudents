@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-24 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-11-28 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -45,7 +45,7 @@ The first step is getting admitted. This page explains how to apply to Leibniz U
 | Item | Required / possible | Notes | Source |
 |----|----|----|----|
 | VPD from uni-assist | Required (non-EU with foreign certificates) | Valid for one year | [uni-assist](https://www.uni-assist.de/en/how-to-apply/plan-your-application/vpd/) |
-| uni-assist fee | Required | Set by the universities; paid regardless of the outcome | [uni-assist – Handling fees](https://www.uni-assist.de/en/how-to-apply/pay-all-fees/handling-fees/) |
+| uni-assist fee | Required | Set by the universities; paid regardless of the outcome | [uni-assist – Handling fees](https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/) |
 | Certified translations | Required (documents not in German or English) | — | [uni-assist – FAQs](https://www.uni-assist.de/en/faqs/plan-your-application/) |
 | Language certificate | Required | Depends on programme | [LUH](https://www.uni-hannover.de/studium/vor-dem-studium/bewerbung-zulassung/voraussetzungen-zum-studium/sprachnachweise) |
 | APS certificate | Required (school/university education in China, India or Vietnam) | Apply in your home country before applying | [61. Visa-required countries & APS](../08-by-nationality/61-visa-required-countries-aps.md) |
@@ -74,7 +74,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 9 | [Niedersächsisches Studienkolleg](https://www.stk.uni-hannover.de/) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
 | 10 | [Recognition in Germany – Assessment of higher education qualifications](https://www.anerkennung-in-deutschland.de/html/en/pro/assessment-higher-education-qualifications.php) | Federal Government – Recognition in Germany | 2026-11-28 | ✅ Opened |
 | 11 | [ZAB – Fees](https://zab.kmk.org/en/statement-comparability/fees) | KMK / ZAB | 2026-11-28 | ✅ Opened |
-| 12 | [uni-assist – Handling fees](https://www.uni-assist.de/en/how-to-apply/pay-all-fees/handling-fees/) | uni-assist | 2026-11-28 | ✅ Opened |
+| 12 | [uni-assist – Handling fees](https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/) | uni-assist | 2026-11-28 | ✅ Opened |
 | 13 | [uni-assist.de](https://www.uni-assist.de/) | uni-assist | 2026-11-28 | ✅ Opened |
 | 14 | [zab.kmk.org](https://zab.kmk.org/) | KMK / ZAB | 2026-11-28 | ✅ Opened |
 

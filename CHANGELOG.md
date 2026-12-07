@@ -5,6 +5,18 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## 2026-12-07 — New site design, news pages, Section 9
+
+Ideas brought over from the Persian handbook's latest version (its changes of 2026-11-29 to 2026-12-05).
+
+- **New website look** (`tools/mkdocs_hooks.py`, `handbook/assets/site.css`, `search.css`, `ui.js`, `marks.js`, `tables.js`, `overrides/`): a calm home page (situation cards, "first week" list, stage map, news cards), a header with quick links (*Where do I start?*, *News*, *Emergency*), a side menu with quiet numbers, the page's warning as one folded red note under the title, sources as numbered notes [3] that jump to the sources table, ℹ️/⚠️ as small icons, "→ page" pointers as one "More" button, contact facts as rows, section start pages as card grids, a new footer and site icon. The Markdown files are unchanged apart from the items below.
+- **News:** every card under *News* on the home page has its own page (`handbook/news/`, one Markdown file per item, with a deadline and days left, a box naming the official source and the date it was read, and a link to the handbook page). *All news* lists everything; old items are marked, not deleted. Three items to start: re-registration for summer 2027, summer 2027 semester dates, and this redesign. The site is rebuilt daily so expired items leave the home page. Field guide: `handbook/news/README.md` and CONTRIBUTING.
+- **Section 9 — Download and Licence:** new pages [69. Free & copyleft](handbook/09-download/69-free-copyleft.md) and [70. Download the whole handbook as one PDF](handbook/09-download/70-download-pdf.md); the home page tag "free & copyleft" links to page 69.
+- **One honest date under each title:** the top line of every page now has *Sources accessed* (the newest access date in its sources table), and the site shows "Links and sources last checked" instead of the review date. `tools/refresh.py` keeps it in step.
+- **Page 28 (Mensa):** tables of all canteens and cafés with map links and websites.
+- **Page 1:** the uni-assist handling-fees link points to the current page.
+- **Link check hardened** (`tools/check_links.sh`, `tools/link-allowlist.txt`, `.github/workflows/links.yml`): retries on no connection and rate limiting, bot-blocking sites are listed as SKIP, only the bot's own issue is touched, and the run fails when links are broken. A new workflow and `tools/check_search_index.py` fail a pull request whose search index is out of date.
+
 ## 2026-11-28 — v1.2.0: link refresh and contributors
 
 - **Links re-checked:** 344 links; 339 answered 200 when the access dates were refreshed (68 pages). Five did not: `esn.org/sections`, `goethe.de/en/spr/ueb.html` and `116117-termine.de` block automated requests (403), `github.com/signup` (403) and the LinkedIn page (999); open them in a browser. Five other links that showed "no connection" in the first run (asta-hannover.de semesterticket, two auswaertiges-amt.de pages, a bamf.de page, BGB § 540) answered 200 when retried.

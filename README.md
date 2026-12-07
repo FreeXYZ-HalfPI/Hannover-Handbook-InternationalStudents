@@ -63,7 +63,9 @@ Everyone can help: correct a figure or deadline, report a broken link, add a per
 |---|---|
 | `handbook/` | The handbook: one Markdown file per topic, one folder per section |
 | `pdf/` | Where `tools/build_pdf.py` writes the PDF; the file is not committed — download it from [Releases](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases) |
-| `tools/check_links.sh` | Checks every external link in `handbook/` and writes `link-report.tsv` |
+| `tools/check_links.sh` | Checks every external link in `handbook/` and the root `.md` files (retries; sites that block bots are listed in `tools/link-allowlist.txt`) and writes `link-report.tsv` |
+| `tools/check_search_index.py` | Fails when `search/search-index.js` is out of date (used by the Search index workflow) |
+| `handbook/news/` | News items shown as cards on the website's home page, one Markdown file each |
 | `tools/refresh.py` | Re-checks all links, sets the access date of sources that answer 200 (never the review date, which a person sets after re-reading a page), refreshes the page boxes; `--build` also rebuilds the search index and PDF |
 | `tools/reviewers.py` | Rebuilds REVIEWERS.md (page, last review date, open ⚠️ items, reviewer) and keeps typed names |
 | `tools/build_sources.py` | Regenerates each page's sources table (section 6) from its links and `link-report.tsv` |
