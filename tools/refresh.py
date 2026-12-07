@@ -7,9 +7,11 @@ Usage: python3 tools/refresh.py [--build]
 1. Runs tools/check_links.sh, which writes link-report.tsv.
 2. Sets the access date ("تاریخ دسترسی" / "Accessed") to today on every
    source row marked ✅ whose links all answered 200 in step 1.
-3. Runs tools/disclaimer.py, so the box at the top of each page and the
+3. Sets the "Sources accessed" date in the line at the top of each page to
+   the newest access date in that page's source table.
+4. Runs tools/disclaimer.py, so the box at the top of each page and the
    section and index dates follow the review dates.
-4. With --build: rebuilds search/search-index.js and the PDF.
+5. With --build: rebuilds search/search-index.js and the PDF.
 
 The review date ("Last reviewed") is NOT touched here: it records when a
 person last checked the page's content, and a link that answers 200 does not
@@ -29,6 +31,8 @@ TODAY = datetime.date.today().isoformat()
 DATE = r"\d{4}-\d{2}-\d{2}"
 URL = re.compile(r"https?://[^)\s|\"<>]+")
 ACCESS = re.compile(DATE)
+# "Sources accessed" in the line at the top of each page (the site shows it as the one date under the title)
+ACCESSED = re.compile(r"(Sources accessed:\*\*\s*)(" + DATE + ")")
 
 
 def run(cmd):
@@ -64,10 +68,13 @@ def refresh_pages(ok):
             new, did = update_row(line, ok)
             lines.append(new)
             touched |= did
-        if not touched:
-            continue
-        page.write_text("\n".join(lines), encoding="utf-8")
-        changed += 1
+        body = "\n".join(lines)
+        dates = [d for line in lines if line.startswith("|") and ("✅" in line or "❌" in line) and "http" in line for d in ACCESS.findall(line)]
+        if dates:
+            body = ACCESSED.sub(lambda m: m.group(1) + max(dates), body, count=1)
+        if body != text:
+            page.write_text(body, encoding="utf-8")
+        changed += touched
     return changed
 
 

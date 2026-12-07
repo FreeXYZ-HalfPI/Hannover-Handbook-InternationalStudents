@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ Last updated: ⁦2026-11-15⁩
+> ### 🗓️ Last updated: ⁦2026-12-07⁩
 >
 > Stay informed about changes: [changelog](../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -158,6 +158,11 @@ The last review date of each page is in the green box at the top.
 - [62. Sanctions, banking and currency restrictions](08-by-nationality/62-sanctions-payment-restrictions.md)
 - [63. Refugees, people with protection status and students from Ukraine](08-by-nationality/63-refugees-protection-status.md)
 - [64. Religion, food, culture and your home community](08-by-nationality/64-religion-food-communities.md)
+
+### [Section 9 — Download and Licence](09-download/README.md)
+
+- [69. Free & copyleft — what does it mean?](09-download/69-free-copyleft.md)
+- [70. Download the whole handbook as one PDF](09-download/70-download-pdf.md)
 
 ## Contributing and maintenance
 

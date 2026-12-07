@@ -26,6 +26,7 @@ theme:
     code: Roboto Mono
   icon:
     logo: material/book-open-page-variant
+  favicon: assets/favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -44,22 +45,22 @@ theme:
   features:
     - navigation.indexes
     - navigation.top
-    - navigation.footer
     - navigation.tracking
     - search.suggest
     - search.highlight
-    - search.share
     - toc.follow
-    - content.action.edit
 
 hooks:
   - tools/mkdocs_hooks.py
 
 extra_css:
   - assets/site.css
+  - assets/search.css
 
 extra_javascript:
   - assets/ui.js
+  - assets/tables.js
+  - assets/marks.js
   - assets/comments.js
 
 extra:
@@ -82,6 +83,7 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
   - toc:
+      title: On this page
       permalink: true
       slugify: !!python/object/apply:pymdownx.slugs.slugify
         kwds:

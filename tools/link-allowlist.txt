@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# URL prefixes that always block automated requests but open fine in a browser.
+# tools/check_links.sh reports them with status SKIP instead of the real status.
+# Format: one URL prefix per line; lines starting with # are ignored.
+https://www.linkedin.com/
+https://github.com/signup
+https://www.make-it-in-germany.com/
+https://esn.org/
+https://www.goethe.de/
+https://www.116117.de/
+https://arztsuche.116117.de/
+# Reachable in a browser, but GitHub's runners get no answer (000, issue #33) or a 403.
+# Confirmed working by hand on 2026-12-05. Check them locally: ALLOWLIST=0 bash tools/check_links.sh
+https://www.gesetze-im-internet.de/
+https://www.daad.de/

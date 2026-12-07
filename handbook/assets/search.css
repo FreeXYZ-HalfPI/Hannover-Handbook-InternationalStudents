@@ -1,0 +1,433 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyleft 🄯 2026 ISL and contributors — loaded after site.css */
+/* ===== Search (2026-11): one search box in the header; on wide screens it grows in
+   place and the results drop down under it. Phones keep the theme's full-screen search.
+   Extra pieces (suggestions, title list) come from ui.js. */
+/* Results: a plain list of titles (ui.js) */
+.md-search-result__list { padding: 0.35rem 0.5rem 0.5rem; }
+.md-search-result .md-search-result__item { margin: 0; padding: 0; border: 0; box-shadow: none; }
+/* A very faint line between results, inset from the edges */
+.md-search-result .md-search-result__item + .md-search-result__item::before {
+  content: ""; display: block; height: 1px; margin: 0.15rem 0.9rem;
+  background: color-mix(in srgb, var(--md-default-fg-color) 7%, transparent);
+}
+.md-search-result .isl-hit {
+  display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 0.9rem; border-radius: 0.6rem;
+  color: var(--md-default-fg-color); text-decoration: none; box-shadow: none;
+}
+.isl-hit__text { flex: 1; display: flex; flex-direction: column; gap: 0.1rem; }
+.isl-hit__title { font-size: 0.8rem; font-weight: 600; line-height: 1.6; }
+.isl-hit__summary { color: var(--md-default-fg-color--light); font-size: 0.68rem; line-height: 1.7; }
+.md-search-result .isl-hit:is(:hover, :focus) { background: color-mix(in srgb, var(--md-accent-fg-color) 9%, transparent); outline: 0; }
+/* A person: name and role, then «call» and «map» buttons */
+.md-search-result .isl-person { display: block; }
+.md-search-result .isl-person__main { display: block; color: inherit; text-decoration: none; box-shadow: none; }
+.isl-person__actions { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.45rem; }
+.md-search-result .isl-action {
+  display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2rem; padding: 0.2rem 0.7rem;
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 2rem;
+  color: var(--md-default-fg-color--light); font-size: 0.66rem; text-decoration: none; box-shadow: none;
+}
+.md-search-result .isl-action svg { width: 0.85rem; height: 0.85rem; fill: currentColor; }
+.md-search-result .isl-action bdi { direction: ltr; unicode-bidi: isolate; }
+.md-search-result .isl-action:is(:hover, :focus) { border-color: var(--md-accent-fg-color); color: var(--md-accent-fg-color); outline: 0; }
+.md-search-result .isl-person:has(.isl-person__main:is(:hover, :focus)) { background: color-mix(in srgb, var(--md-accent-fg-color) 9%, transparent); }
+/* Searching… (ui.js toggles .isl-searching, then .isl-reveal) */
+.isl-loading { display: none; padding: 0.8rem 1rem 0.9rem; }
+.isl-searching .isl-loading { display: block; }
+.isl-searching .md-search-result { display: none; }
+.isl-loading__label { margin: 0 0 0.7rem; color: var(--md-default-fg-color--light); font-size: 0.66rem; }
+.isl-loading__label::after { content: "…"; display: inline-block; width: 1.2em; animation: isl-dots 1.2s steps(4, end) infinite; overflow: hidden; vertical-align: bottom; }
+.isl-loading__row { padding: 0.55rem 0; }
+.isl-loading__row + .isl-loading__row { border-top: 1px solid color-mix(in srgb, var(--md-default-fg-color) 7%, transparent); }
+.isl-loading__line {
+  display: block; height: 0.7rem; width: 55%; margin: 0.2rem 0 0.45rem; border-radius: 0.35rem;
+  background: linear-gradient(90deg, var(--md-default-fg-color--lightest) 25%,
+    color-mix(in srgb, var(--md-default-fg-color) 4%, transparent) 50%, var(--md-default-fg-color--lightest) 75%);
+  background-size: 300% 100%; animation: isl-shimmer 1.1s ease-in-out infinite;
+}
+.isl-loading__line--short { width: 85%; height: 0.55rem; opacity: 0.7; }
+.isl-loading__row:nth-child(3) .isl-loading__line { width: 42%; }
+.isl-loading__row:nth-child(4) .isl-loading__line { width: 62%; }
+/* the thin bar under the search box */
+.isl-searching .md-search__form { position: relative; }
+.isl-searching .md-search__form::after {
+  content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 2px; z-index: 3;
+  background: linear-gradient(90deg, transparent, var(--md-accent-fg-color), transparent);
+  background-size: 40% 100%; background-repeat: no-repeat; animation: isl-bar 1s ease-in-out infinite;
+}
+/* results come in one after another */
+.isl-reveal .md-search-result__item { animation: isl-in 0.45s ease-out both; animation-delay: 0.1s; }
+.isl-reveal .md-search-result__item:nth-child(2) { animation-delay: 0.35s; }
+.isl-reveal .md-search-result__item:nth-child(3) { animation-delay: 0.6s; }
+.isl-reveal .md-search-result__item:nth-child(4) { animation-delay: 0.85s; }
+.isl-reveal .md-search-result__item:nth-child(5) { animation-delay: 1.1s; }
+.isl-reveal .md-search-result__meta { animation: isl-fade 0.3s ease-out both; }
+@keyframes isl-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes isl-shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@keyframes isl-bar { from { background-position: -40% 0; } to { background-position: 140% 0; } }
+@keyframes isl-in { from { opacity: 0; transform: translateY(-0.6rem); } to { opacity: 1; transform: none; } }
+@keyframes isl-dots { from { width: 0; } to { width: 1.2em; } }
+@media (prefers-reduced-motion: reduce) {
+  .isl-loading__line, .isl-loading__label::after, .isl-searching .md-search__form::after { animation: none; }
+  .isl-reveal .md-search-result__item, .isl-reveal .md-search-result__meta { animation: isl-fade 0.2s both; animation-delay: 0s; }
+}
+.isl-suggest { display: none; padding: 0.9rem 1rem 1rem; }
+.md-search__inner:has(.md-search__input:placeholder-shown) .isl-suggest { display: block; }
+.md-search__inner:has(.md-search__input:placeholder-shown) .md-search-result__meta { display: none; }
+.isl-suggest__title { margin: 0 0 0.6rem; color: var(--md-default-fg-color--light); font-size: 0.68rem; font-weight: 700; }
+.isl-suggest__chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.isl-suggest__chip {
+  min-height: 2.2rem; padding: 0.3rem 0.85rem; border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 2rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color);
+  font: inherit; font-size: 0.72rem; cursor: pointer;
+}
+.isl-suggest__chip:hover, .isl-suggest__chip:focus-visible {
+  border-color: var(--md-accent-fg-color); outline: 0;
+  background: color-mix(in srgb, var(--md-accent-fg-color) 10%, transparent);
+}
+.isl-suggest__more { margin: 0.9rem 0 0; font-size: 0.68rem; }
+.isl-suggest__more a { color: var(--md-typeset-a-color); }
+
+@media screen and (min-width: 60em) {
+  /* Closed: a calm search box, a pill like the other header buttons (rounder corners open too) */
+  .md-search__inner { width: 15rem; }
+  .md-search__form { position: relative; height: 1.8rem; border-radius: 0.9rem; background: rgba(255, 255, 255, 0.16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25); }
+  .md-search__form:hover { background: rgba(255, 255, 255, 0.24); }
+  .md-search__input { font-size: 0.75rem; }
+
+  /* Open: the header box itself grows, and the results drop down right under it */
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__inner { width: min(36rem, 52vw); }
+  /* The same shade open and closed: the theme's own (darker) one came back for a frame on
+     closing, before it faded, so the page flashed darker. Only the opacity changes. */
+  .md-search__overlay { background-color: rgba(10, 20, 35, 0.35); }
+  .isl-closing .md-search__overlay { transition: width 0ms 0.32s, height 0ms 0.32s, opacity 0.32s cubic-bezier(0.4, 0, 0.2, 1); }
+  /* Box and results read as one piece: one surface, one shadow that falls only below it */
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__form {
+    border-radius: 0.9rem 0.9rem 0 0; background: var(--md-default-bg-color); box-shadow: none;
+  }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__input { font-size: 0.8rem; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__input::placeholder { color: var(--md-default-fg-color--lighter); }
+  .md-search__output { top: 1.9rem; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__output {
+    top: 1.9rem; margin-top: -0.1rem; border-radius: 0 0 1rem 1rem; background: var(--md-default-bg-color);
+    box-shadow: 0 1.1rem 1.8rem -0.6rem rgba(0, 0, 0, 0.35);
+  }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap { box-shadow: none; }
+  /* Box and results open at the same moment: the theme fades them in with different
+     delays, which shows a light strip between them for a split second. */
+  .md-search__output, .md-search__scrollwrap, .md-search__input::placeholder { transition: none; }
+  /* A soft opening: the box turns white at once and widens smoothly, and the results
+     area unfolds downward from its bottom edge (no fade, so no strip between them). */
+  .md-search__inner { transition: width 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .md-search__form { transition: none; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__output { animation: isl-unfold 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap > * { animation: isl-fade 0.3s 0.12s ease-out both; }
+  @keyframes isl-unfold { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 -3rem 0); } }
+  /* A soft closing, the opening backwards (ui.js sets .isl-closing for half a second): the
+     results fold up into the box, then the box turns back to the header colour and narrows.
+     Without it the white box turned blue at full width in one frame (a flash), then jumped. */
+  .isl-closing .md-search__output {
+    opacity: 1; visibility: visible; top: 1.9rem; margin-top: -0.1rem; border-radius: 0 0 1rem 1rem;
+    background: var(--md-default-bg-color); box-shadow: 0 1.1rem 1.8rem -0.6rem rgba(0, 0, 0, 0.35);
+    animation: isl-fold 0.24s cubic-bezier(0.45, 0, 0.55, 1) both;
+  }
+  /* the theme collapses the results to nothing at once: keep them while they fold */
+  .isl-closing .md-search__scrollwrap { width: auto; max-height: min(65vh, 36rem); box-shadow: none; }
+  .isl-closing .md-search-result__list[hidden] { display: block; }   /* the theme hides the list on closing */
+  /* the content fades first, as it faded in last on opening, so its lines are not seen
+     re-wrapping while the box narrows */
+  .isl-closing .md-search__scrollwrap > * { animation: isl-fade-out 0.1s ease-in both; }
+  @keyframes isl-fade-out { from { opacity: 1; } to { opacity: 0; } }
+  /* folding and narrowing together, like the opening; the box turns back to the header
+     colour only when the panel under it is (almost) gone, so no white hangs under a blue box */
+  .isl-closing .md-search__form {
+    transition: background-color 0.16s ease 0.18s, box-shadow 0.16s ease 0.18s, border-radius 0.12s ease 0.16s;
+  }
+  .isl-closing .md-search__input { transition: color 0.16s ease 0.18s; }
+  .isl-closing .md-search__inner { transition: width 0.32s cubic-bezier(0.4, 0, 0.2, 1); }
+  /* no slow tail: the last of the empty panel fades too, so no white strip stays under the box */
+  @keyframes isl-fold {
+    from { clip-path: inset(0 0 -3rem 0); opacity: 1; }
+    65% { opacity: 1; }
+    to { clip-path: inset(0 0 100% 0); opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .md-search__inner, .md-search__form { transition: none; }
+    .isl-closing .md-search__output { animation: none; visibility: hidden; }
+    .isl-closing .md-search__scrollwrap > * { animation: none; }
+    .isl-closing .md-search__form, .isl-closing .md-search__input, .isl-closing .md-search__inner { transition: none; }
+    [data-md-toggle="search"]:checked ~ .md-header .md-search__output,
+    [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap > * { animation: none; }
+  }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap { width: auto; max-height: min(65vh, 36rem); }
+
+  .md-search-result__meta { padding-inline: 1rem; background: none; box-shadow: none; border-bottom: 1px solid color-mix(in srgb, var(--md-default-fg-color) 7%, transparent); font-size: 0.62rem; }
+
+  /* The header box is always visible here, so no floating button */
+}
+
+/* No faded completion under the typed word: in Persian (joined letters, and a different
+   font size on phones) it never lines up with the text and makes it unreadable. */
+.md-search__suggest { display: none !important; }
+
+/* ===== Home page (2026-12): the big box opens the search right where it is, on every screen (ui.js openHere
+   moves the header's .md-search__inner into .isl-search-slot while the search is open, and
+   leaves .isl-search-ghost, a look-alike of the closed header box, in the header).
+   One card, one motion: closed, the card looks exactly like the big box (same pill, text,
+   icon, key hint); opening, it grows downward while the page dims, both with the same
+   duration and curve; closing is the same motion backwards. */
+.isl-search-ghost { display: none; }
+@media screen and (min-width: 60em) {
+  .md-header .isl-search-ghost {
+    display: flex; align-items: center; gap: 0.45rem; float: left; width: 15rem; height: 1.8rem; margin: 0.1rem 0;
+    padding: 0 0.5rem; border: 0; border-radius: 0.9rem; cursor: pointer; font: inherit; font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.85); background: rgba(255, 255, 255, 0.16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+  }
+  [dir="ltr"] .md-header .isl-search-ghost { float: right; }
+  .isl-search-ghost svg { width: 1.2rem; height: 1.2rem; fill: #fff; flex: none; transform: scaleX(-1); }
+  [dir="ltr"] .isl-search-ghost svg { transform: none; }
+}
+/* The home page hides its header's search part only after the search has closed (site.css
+   «Home page header»: visibility 0s 0.42s); on opening it shows at once, or the page dimmed
+   only after 0.42s. */
+html:not(.isl-home-bar) body:has(.isl-head) [data-md-toggle="search"]:checked ~ .md-header .md-search { transition: none; }
+/* the card itself, on every screen (phones: sizes below, «Phones and tablets») */
+@media screen {
+  .isl-search-inline .isl-head .isl-search-btn { display: none; }
+  .isl-search-slot {
+    --isl-s-t: 0.38s cubic-bezier(0.32, 0.72, 0, 1);          /* the one motion */
+    --isl-s-line: color-mix(in srgb, var(--md-default-fg-color) 9%, transparent);
+    --isl-s-bg: var(--isl-card-bg, var(--md-default-bg-color));
+    --isl-s-soft: color-mix(in srgb, #1d4e89 5%, var(--md-default-bg-color));
+    --isl-s-ink: var(--isl-ink, var(--md-default-fg-color));
+    --isl-s-rest: 0 0 0 1px var(--isl-s-line), 0 1px 2px rgba(13, 27, 46, 0.04), 0 14px 34px -14px rgba(13, 27, 46, 0.28);
+    --isl-s-lift: 0 0 0 1px transparent, 0 2px 6px rgba(13, 27, 46, 0.06), 0 2.2rem 4rem -1.2rem rgba(13, 27, 46, 0.45);
+    position: relative; z-index: 5; width: 100%; max-width: 34rem; height: 3.6rem; margin: 2rem auto 0; text-align: start;
+  }
+  [data-md-color-scheme="slate"] .isl-search-slot { --isl-s-soft: color-mix(in srgb, #fff 10%, var(--md-default-bg-color)); }
+
+  /* the card: the inner box itself, laid over the page (the page does not move) */
+  .isl-search-slot .md-search__inner {
+    position: absolute; top: 0; inset-inline: 0; float: none; width: auto !important; padding: 0;
+    border-radius: 1.8rem; background: var(--isl-s-bg); box-shadow: var(--isl-s-rest);
+    transition: box-shadow var(--isl-s-t);
+  }
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__inner { box-shadow: var(--isl-s-lift); }
+
+  /* the field: the big box's text, icon and key hint in the same places */
+  .isl-search-slot .md-search__form,
+  .isl-search-slot .md-search__form:hover,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__form {
+    height: 3.6rem; border-radius: 1.8rem; background: none; color: var(--isl-s-ink); box-shadow: none; clip-path: none; transition: none;
+  }
+  .isl-search-slot .md-search__input { font-size: 0.88rem; font-weight: 500; color: var(--isl-s-ink); caret-color: var(--md-accent-fg-color); }
+  [dir="rtl"] .isl-search-slot .md-search__input { padding-right: 3.2rem; padding-left: 4.5rem; }
+  [dir="ltr"] .isl-search-slot .md-search__input { padding-left: 3.2rem; padding-right: 4.5rem; }
+  .isl-search-slot .md-search__input::placeholder,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__input::placeholder { color: var(--isl-muted, color-mix(in srgb, var(--md-default-fg-color) 55%, transparent)); transition: none; }
+  .isl-search-slot .md-search__icon { color: var(--isl-s-ink) !important; }
+  .isl-search-slot .md-search__icon[for="__search"] { top: 1.2rem; }
+  [dir="rtl"] .isl-search-slot .md-search__icon[for="__search"] { right: 1.3rem; }
+  [dir="ltr"] .isl-search-slot .md-search__icon[for="__search"] { left: 1.3rem; }
+  .isl-search-slot .md-search__options { top: 1.2rem; }
+  [dir="rtl"] .isl-search-slot .md-search__options { left: 0.9rem; }
+  [dir="ltr"] .isl-search-slot .md-search__options { right: 0.9rem; }
+  .isl-search-slot .md-search__suggest { display: none; }
+  /* the panel: part of the card, its height grows from nothing (grid rows 0fr → 1fr) */
+  .isl-search-slot .md-search__output,
+  .isl-closing .isl-search-slot .md-search__output,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__output {
+    position: relative; top: auto; margin: 0; display: grid; grid-template-rows: 0fr; opacity: 1; visibility: visible;
+    border-radius: 0 0 1.8rem 1.8rem; background: none; box-shadow: none; clip-path: none; animation: none; overflow: hidden;
+    transition: grid-template-rows var(--isl-s-t);
+  }
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__output { grid-template-rows: 1fr; }
+  .isl-search-slot .md-search__output::before {
+    content: ""; position: absolute; z-index: 1; top: 0; inset-inline: 1.3rem; border-top: 1px solid var(--isl-s-line);
+    opacity: 0; transition: opacity 0.2s ease;
+  }
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__output::before { opacity: 1; transition-delay: 0.05s; }
+  .isl-search-slot .md-search__scrollwrap,
+  .isl-closing .isl-search-slot .md-search__scrollwrap,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__scrollwrap {
+    min-height: 0; width: auto; max-height: min(55vh, 30rem); padding: 0; background: none; box-shadow: none;
+  }
+  /* the theme hides the list the moment the search closes: kept while the card folds, or the
+     results dropped away at once, ahead of the card */
+  .isl-closing .isl-search-slot .md-search-result__list[hidden] { display: block; }
+  /* room under the last result: inside the content, as padding on the panel itself stays when
+     its row is 0fr (the closed card then was 9px taller than the box it turns back into) */
+  .isl-search-slot .md-search-result__list { padding-bottom: 0.5rem; }
+  /* the content: fades in as the card opens, out first as it closes */
+  .isl-search-slot .md-search__scrollwrap > *,
+  .isl-closing .isl-search-slot .md-search__scrollwrap > *,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__scrollwrap > * {
+    animation: none; opacity: 0; transition: opacity 0.14s ease;
+  }
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__scrollwrap > * { opacity: 1; transition: opacity 0.26s ease 0.1s; }
+
+  /* the page dims with the same motion as the card */
+  html.isl-search-inline body .md-search__overlay { transition: width 0ms 0.38s, height 0ms 0.38s, opacity var(--isl-s-t, 0.38s ease); --isl-s-t: 0.38s cubic-bezier(0.32, 0.72, 0, 1); }
+  html.isl-search-inline [data-md-toggle="search"]:checked ~ .md-header .md-search__overlay { transition: width 0ms, height 0ms, opacity 0.38s cubic-bezier(0.32, 0.72, 0, 1); }
+
+  /* nothing typed: only the suggestions (the empty results list still took room) */
+  .isl-search-slot .md-search__inner:has(.md-search__input:placeholder-shown) .md-search-result { display: none; }
+
+  /* suggestions: quiet title, soft chips */
+  .isl-search-slot .isl-suggest { padding: 1.1rem 1.35rem 0.8rem; }
+  .isl-search-slot .isl-suggest__title { margin: 0 0 0.7rem; font-size: 0.64rem; font-weight: 600; color: color-mix(in srgb, var(--md-default-fg-color) 50%, transparent); }
+  .isl-search-slot .isl-suggest__chips { gap: 0.4rem; }
+  .isl-search-slot .isl-suggest__chip {
+    min-height: 2rem; padding: 0.25rem 0.85rem; border: 0; border-radius: 999px; background: var(--isl-s-soft);
+    color: var(--isl-s-ink); font-size: 0.72rem; font-weight: 500; transition: background 0.15s ease, box-shadow 0.15s ease;
+  }
+  .isl-search-slot .isl-suggest__chip:hover, .isl-search-slot .isl-suggest__chip:focus-visible {
+    background: color-mix(in srgb, var(--md-accent-fg-color) 14%, var(--isl-s-bg)); color: var(--isl-s-ink);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--md-accent-fg-color) 35%, transparent);
+  }
+  .isl-search-slot .isl-suggest p.isl-suggest__more { margin: 0.9rem 0 0; font-size: 0.66rem; }
+  .isl-search-slot .isl-suggest__more a { color: color-mix(in srgb, var(--md-default-fg-color) 55%, transparent); text-decoration: none; }
+  .isl-search-slot .isl-suggest__more a:hover { color: var(--md-typeset-a-color); }
+
+  /* results: rows that light up softly, no rules between them; the card sits in the page's
+     text (.md-typeset), whose margins around lists made a wide empty band between «۳ نتیجه
+     مرتبط» and the first result: none here, and a compact line above the results */
+  .isl-search-slot .md-search-result__meta { padding-inline: 1.35rem; padding-top: 0.35rem; line-height: 1.3rem; border: 0; font-size: 0.6rem; color: color-mix(in srgb, var(--md-default-fg-color) 50%, transparent); }
+  .md-typeset .isl-search-slot .md-search-result__list { margin: 0; padding: 0 0.6rem; }
+  .isl-search-slot .md-search-result__item { border-radius: 1rem; }
+  .isl-search-slot .md-search-result__item::before, .isl-search-slot .md-search-result__item::after { display: none !important; }
+  .isl-search-slot .md-search-result__item + .md-search-result__item { box-shadow: none; border: 0; }
+  .isl-search-slot .md-search-result__link { border-radius: 1rem; transition: background 0.12s ease; }
+  .isl-search-slot .md-search-result__link:is(:hover, :focus, [data-md-state="active"]) { background: var(--isl-s-soft); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .isl-search-slot .md-search__inner, .isl-search-slot .md-search__output, .isl-search-slot .md-search__output::before,
+    .isl-search-slot .md-search__scrollwrap > *, html.isl-search-inline body .md-search__overlay { transition: none !important; }
+  }
+}
+
+/* ===== Phones and tablets (2026-12): the search as on wide screens, not a page of its own.
+   The theme covered the screen with a white sheet (a growing white circle) and showed the
+   results as a separate page. Here the page stays visible under the same soft dark overlay,
+   and the results hang under the box as a rounded card that unfolds on opening and folds up
+   on closing: in the blue header on the pages, in place of the big box on the home page.
+   The arrow in the box or a tap on the dark area closes it. */
+@media screen and (max-width: 59.984375em) {
+  .md-search__overlay,
+  [dir="rtl"] .md-search__overlay, [dir="ltr"] .md-search__overlay {
+    position: fixed; top: 0; left: 0; right: 0; width: 100%; height: 0; border-radius: 0; pointer-events: none;
+    transform: none !important; background-color: rgba(10, 20, 35, 0.35); opacity: 0;
+    transition: opacity 0.32s cubic-bezier(0.4, 0, 0.2, 1), height 0ms 0.32s;
+  }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__overlay {
+    height: 100%; opacity: 1; pointer-events: auto; transition: opacity 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), height 0ms;
+  }
+  .md-search-result__meta { padding-inline: 1rem; background: none; box-shadow: none; border-bottom: 1px solid color-mix(in srgb, var(--md-default-fg-color) 7%, transparent); font-size: 0.62rem; }
+
+  /* -- in the header (every page but the top of the home page) -- */
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__inner, .isl-closing .md-header .md-search__inner,
+  [dir="rtl"] [data-md-toggle="search"]:checked ~ .md-header .md-search__inner, [dir="rtl"] .isl-closing .md-header .md-search__inner {
+    top: 0.35rem; left: 0.5rem; right: 0.5rem; width: auto; height: auto; overflow: visible;
+    opacity: 1; transform: none; transition: none;
+  }
+  .md-header .md-search__input { height: 1.9rem; }
+  .md-header .md-search__icon[for="__search"], .md-header .md-search__options { top: 0.35rem; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__form {
+    height: 1.9rem; border-radius: 0.95rem 0.95rem 0 0; background: var(--md-default-bg-color); box-shadow: none;
+    transform-origin: 100% 50%; animation: isl-m-grow 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  [dir="ltr"] [data-md-toggle="search"]:checked ~ .md-header .md-search__form { transform-origin: 0 50%; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__output, .isl-closing .md-header .md-search__output {
+    top: 1.9rem; bottom: auto; margin-top: -0.05rem; border-radius: 0 0 1rem 1rem; background: var(--md-default-bg-color);
+    box-shadow: 0 1.1rem 1.8rem -0.6rem rgba(0, 0, 0, 0.35);
+  }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__output { animation: isl-m-unfold 0.42s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap, .isl-closing .md-header .md-search__scrollwrap {
+    height: auto; max-height: calc(100vh - 3.6rem); max-height: calc(100dvh - 3.6rem); box-shadow: none;
+  }
+  /* the card and its content move as one (the width does not change here, so unlike wide
+     screens nothing re-wraps): never an empty white card, opening or closing */
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap > * { animation: isl-m-in 0.2s ease-out both; }
+  /* closing (ui.js sets .isl-closing for a moment): the card folds up into the box with its
+     content and fades, the box draws back, the dark overlay fades */
+  .isl-closing .md-header .md-search-result__list[hidden] { display: block; }
+  .isl-closing .md-header .md-search__output { animation: isl-m-fold 0.26s cubic-bezier(0.45, 0, 0.55, 1) both; }
+  .isl-closing .md-header .md-search__form {
+    height: 1.9rem; border-radius: 0.95rem; background: var(--md-default-bg-color);
+    transform-origin: 100% 50%; animation: isl-m-shrink 0.2s 0.14s cubic-bezier(0.4, 0, 1, 1) both;
+  }
+  [dir="ltr"] .isl-closing .md-header .md-search__form { transform-origin: 0 50%; }
+
+  /* -- on the home page, in place of the big box (the card of «Home page» above, phone sizes;
+     the theme's phone rules for the fixed full-screen search are undone here) -- */
+  .isl-search-slot { height: 3.3rem; max-width: none; margin-top: 1.5rem; }
+  .isl-search-slot .md-search__inner, .isl-closing .isl-search-slot .md-search__inner,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__inner {
+    position: absolute; top: 0; left: 0; right: 0; width: auto; height: auto; overflow: visible;
+    opacity: 1; transform: none; border-radius: 1.65rem; transition: box-shadow var(--isl-s-t);
+  }
+  .isl-search-slot .md-search__form,
+  .isl-search-slot .md-search__form:hover,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__form { height: 3.3rem; border-radius: 1.65rem; animation: none; }
+  /* the card looks exactly like the big box it opens from: the same text size (0.86rem, the
+     phone box; at least 16px, so iPhones do not zoom in) and the same magnifier in the same
+     place (the theme shows a back arrow there on phones; a tap on the dark area closes) */
+  .isl-search-slot .md-search__input { height: 3.3rem; font-size: 0.86rem; font-weight: 500; }
+  .isl-search-slot .md-search__icon[for="__search"], .isl-search-slot .md-search__options { top: 1.05rem; }
+  [dir="rtl"] .isl-search-slot .md-search__icon[for="__search"] { right: 1.15rem; }
+  [dir="ltr"] .isl-search-slot .md-search__icon[for="__search"] { left: 1.15rem; }
+  .isl-search-slot .md-search__icon[for="__search"] svg:first-child { display: block; }
+  .isl-search-slot .md-search__icon[for="__search"] svg:last-child:not(:first-child) { display: none; }
+  .isl-search-slot .md-search__output, .isl-closing .isl-search-slot .md-search__output,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__output { top: auto; bottom: auto; border-radius: 0 0 1.65rem 1.65rem; }
+  .isl-search-slot .md-search__scrollwrap, .isl-closing .isl-search-slot .md-search__scrollwrap,
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__scrollwrap {
+    height: auto; max-height: calc(100vh - 6rem); max-height: calc(100dvh - 6rem);
+  }
+  /* the stand-in that takes the focus at the tap, where the box ends up (ui.js openHere):
+     invisible, 16px so iPhones do not zoom */
+  .isl-stand-in {
+    position: fixed; top: 12px; left: 1rem; right: 1rem; height: 3.3rem; opacity: 0; border: 0; padding: 0;
+    font-size: 16px; background: none; color: transparent; caret-color: transparent; pointer-events: none; z-index: -1;
+  }
+  /* the glide (ui.js .isl-glide): the page does not move; the card leaves the big box's place
+     for the top of the screen and comes back to it, with the motion of the wide-screen card */
+  html.isl-glide [data-md-toggle="search"] ~ .md-container .isl-search-slot .md-search__inner {
+    position: fixed; top: 12px; left: var(--isl-l, 1rem); right: var(--isl-r, 1rem);
+    transform: translateY(var(--isl-dy, 0)); will-change: transform;
+    transition: transform 0.42s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.42s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  html.isl-glide [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__inner { transform: translateY(0); }
+  /* the results under the box at the top: at most 55% of the screen, so a good part of the
+     dimmed page stays below the card to tap on and close it (as outside the card on wide screens) */
+  html.isl-glide [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__scrollwrap {
+    max-height: 55vh; max-height: 55dvh;
+  }
+  /* closing, the content goes with the card as it folds (the width does not change here, so
+     there is nothing to hide early, and an early fade left an empty white card for a moment) */
+  html.isl-glide .isl-closing .isl-search-slot .md-search__scrollwrap > * { opacity: 1; transition: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html.isl-glide [data-md-toggle="search"] ~ .md-container .isl-search-slot .md-search__inner { transition: none; }
+  }
+  /* the content comes with the card, no wait (an empty white card showed for a moment) */
+  [data-md-toggle="search"]:checked ~ .md-container .isl-search-slot .md-search__scrollwrap > * { transition: opacity 0.2s ease; }
+  html.isl-search-inline body .md-search__overlay { transition: opacity var(--isl-s-t, 0.38s ease), height 0ms 0.38s; }
+  html.isl-search-inline [data-md-toggle="search"]:checked ~ .md-header .md-search__overlay { transition: opacity 0.38s cubic-bezier(0.32, 0.72, 0, 1), height 0ms; }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-md-toggle="search"]:checked ~ .md-header .md-search__form,
+    [data-md-toggle="search"]:checked ~ .md-header .md-search__output,
+    [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap > * { animation: none; }
+    .isl-closing .md-header .md-search__inner { visibility: hidden; }
+  }
+}
+@keyframes isl-m-grow { from { opacity: 0; transform: scaleX(0.6); } to { opacity: 1; transform: none; } }
+@keyframes isl-m-shrink { from { opacity: 1; transform: none; } to { opacity: 0; transform: scaleX(0.6); } }
+@keyframes isl-m-unfold { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 -3rem 0); } }
+@keyframes isl-m-fold {
+  from { clip-path: inset(0 0 -3rem 0); opacity: 1; }
+  to { clip-path: inset(0 0 100% 0); opacity: 0; }
+}
+@keyframes isl-m-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes isl-m-out { from { opacity: 1; } to { opacity: 0; } }
