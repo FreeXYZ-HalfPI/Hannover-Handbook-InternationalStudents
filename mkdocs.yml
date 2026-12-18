@@ -52,12 +52,14 @@ theme:
 
 hooks:
   - tools/mkdocs_hooks.py
+  - tools/search_hooks.py
 
 extra_css:
   - assets/site.css
   - assets/search.css
 
 extra_javascript:
+  - assets/search-en.js
   - assets/ui.js
   - assets/tables.js
   - assets/marks.js

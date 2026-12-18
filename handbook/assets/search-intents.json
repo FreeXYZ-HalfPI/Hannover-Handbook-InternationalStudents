@@ -1,0 +1,918 @@
+{
+ "_comment": "What people usually look for when they search a word. «words»: what they type. «results»: the pages that answer that need, best first, each with one line written for that need; they are shown above the normal results. assets/search-en.js reads this file. Paths are relative to handbook/ (page folder). tools/search_hooks.py warns in the build log when a path is not a page.",
+ "intents": [
+  {
+   "words": [
+    "sick",
+    "ill",
+    "illness",
+    "flu",
+    "fever",
+    "cold",
+    "headache",
+    "doctor",
+    "krank",
+    "krankschreibung",
+    "sick note",
+    "medical certificate"
+   ],
+   "results": [
+    [
+     "04-everyday-life/33-doctor-pharmacy/",
+     "Ill? Find a GP, book an appointment and get a sick note for work or university."
+    ],
+    [
+     "01-arriving-in-hannover/07-health-insurance/",
+     "You need health insurance (and your card) before a doctor will treat you normally."
+    ],
+    [
+     "04-everyday-life/37-emergency/",
+     "Emergency numbers: 112 for emergencies, 116117 outside surgery hours."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "emergency",
+    "police",
+    "ambulance",
+    "112",
+    "110",
+    "accident",
+    "danger",
+    "unsafe"
+   ],
+   "results": [
+    [
+     "04-everyday-life/37-emergency/",
+     "Emergency numbers, what to say on the phone and city services."
+    ],
+    [
+     "04-everyday-life/33-doctor-pharmacy/",
+     "Doctors, out-of-hours care and pharmacies."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "flat",
+    "apartment",
+    "room",
+    "rent",
+    "housing",
+    "accommodation",
+    "wg",
+    "wohnung",
+    "landlord",
+    "deposit",
+    "kaution",
+    "mietvertrag",
+    "lease",
+    "dorm",
+    "student residence"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/04-housing/",
+     "Where to look for a room or flat, how to avoid scams and what to check in the rental contract."
+    ],
+    [
+     "01-arriving-in-hannover/05-anmeldung/",
+     "After moving in: get the landlord's confirmation and register your address."
+    ],
+    [
+     "03-university-services/23-studentenwerk/",
+     "Studentenwerk halls of residence and housing advice."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "anmeldung",
+    "register",
+    "registration",
+    "address",
+    "meldebescheinigung",
+    "buergeramt",
+    "bürgeramt",
+    "registering"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/05-anmeldung/",
+     "Register your address within two weeks of moving in; you need it for almost everything else."
+    ],
+    [
+     "07-resources/54-checklist/",
+     "The order of everything to do in the first week and month."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "bank",
+    "account",
+    "sparkasse",
+    "iban",
+    "blocked account",
+    "sperrkonto",
+    "money",
+    "card"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/06-bank-account/",
+     "Opening a current account in Hannover: banks, documents and costs."
+    ],
+    [
+     "01-arriving-in-hannover/02-before-arrival-visa/",
+     "Blocked account and proof of finances for your visa."
+    ],
+    [
+     "08-by-nationality/62-sanctions-payment-restrictions/",
+     "If your country has banking or payment restrictions."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "insurance",
+    "health insurance",
+    "krankenversicherung",
+    "tk",
+    "aok",
+    "barmer",
+    "public insurance",
+    "private insurance",
+    "m10",
+    "ehic"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/07-health-insurance/",
+     "Statutory or private health insurance, certificates and the M10 for enrolment."
+    ],
+    [
+     "02-starting-your-studies/12-admission-enrolment/",
+     "Enrolment needs proof of insurance."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "visa",
+    "entry visa",
+    "embassy",
+    "type d",
+    "national visa",
+    "schengen visa"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/02-before-arrival-visa/",
+     "Visa appointment, documents and proof of finances before you travel."
+    ],
+    [
+     "08-by-nationality/58-overview-which-rules-apply/",
+     "Which rules apply to your nationality."
+    ],
+    [
+     "08-by-nationality/61-visa-required-countries-aps/",
+     "Visa-required countries and the APS certificate."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "residence permit",
+    "aufenthaltserlaubnis",
+    "permit",
+    "ausländerbehörde",
+    "auslaenderbehoerde",
+    "immigration office",
+    "extend visa",
+    "fiktionsbescheinigung"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/10-residence-permit/",
+     "Applying for and extending your residence permit as a non-EU student."
+    ],
+    [
+     "08-by-nationality/60-visa-free-nationalities/",
+     "Visa-free nationalities: applying for the permit in Germany."
+    ],
+    [
+     "08-by-nationality/59-eu-eea-swiss/",
+     "EU, EEA and Swiss citizens do not need a permit."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "apply",
+    "application",
+    "admission",
+    "uni-assist",
+    "vpd",
+    "deadline",
+    "certificates",
+    "recognition",
+    "zulassung"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/01-application-uni-assist/",
+     "Applying through uni-assist: deadlines, documents and recognition of your certificates."
+    ],
+    [
+     "02-starting-your-studies/12-admission-enrolment/",
+     "After admission: final enrolment."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "enrol",
+    "enroll",
+    "enrolment",
+    "enrollment",
+    "immatrikulation",
+    "matriculation",
+    "semester fee",
+    "semesterbeitrag",
+    "leibnizcard",
+    "student card",
+    "student id"
+   ],
+   "results": [
+    [
+     "02-starting-your-studies/12-admission-enrolment/",
+     "Final enrolment step by step."
+    ],
+    [
+     "02-starting-your-studies/13-semester-fee-leibnizcard/",
+     "Pay the semester fee, get your LeibnizCard and semester ticket."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "sim",
+    "sim card",
+    "phone",
+    "mobile",
+    "internet",
+    "wifi",
+    "wi-fi",
+    "phone number",
+    "contract",
+    "mobile contract"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/08-sim-internet/",
+     "SIM cards, prepaid or contract, and getting internet at home."
+    ],
+    [
+     "04-everyday-life/32-contracts/",
+     "Internet, mobile and service contracts: notice periods and traps."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "bus",
+    "train",
+    "tram",
+    "ticket",
+    "deutschlandticket",
+    "semester ticket",
+    "transport",
+    "bike",
+    "bicycle",
+    "gvh",
+    "public transport"
+   ],
+   "results": [
+    [
+     "04-everyday-life/30-public-transport/",
+     "Semester ticket, Deutschlandticket, buses, trams and cycling."
+    ],
+    [
+     "01-arriving-in-hannover/03-arrival-transport/",
+     "Getting from the airport or station to your home in the first days."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "job",
+    "work",
+    "working",
+    "minijob",
+    "werkstudent",
+    "hiwi",
+    "part-time",
+    "part time",
+    "earn",
+    "allowed to work",
+    "work permit"
+   ],
+   "results": [
+    [
+     "05-work-finance-career/40-student-jobs/",
+     "How much and where you may work as a student; Minijob, Werkstudent and HiWi."
+    ],
+    [
+     "05-work-finance-career/42-tax-payslip/",
+     "Tax, payslips and insurance when you work."
+    ],
+    [
+     "05-work-finance-career/41-job-search-cv/",
+     "Finding a job and writing a German CV."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "tax",
+    "steuer",
+    "tax id",
+    "steuer-id",
+    "steuernummer",
+    "tax return",
+    "payslip",
+    "rundfunkbeitrag",
+    "gez",
+    "broadcasting fee",
+    "letters",
+    "post"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/09-tax-id-broadcasting-fee/",
+     "Your tax ID, the broadcasting fee and how to handle official letters."
+    ],
+    [
+     "05-work-finance-career/42-tax-payslip/",
+     "Tax, payslips and work-related insurance."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "scholarship",
+    "funding",
+    "grant",
+    "bafög",
+    "bafoeg",
+    "stipendium",
+    "financial aid",
+    "daad",
+    "money problems",
+    "afford"
+   ],
+   "results": [
+    [
+     "05-work-finance-career/43-scholarships/",
+     "Scholarships and financial support for international students."
+    ],
+    [
+     "03-university-services/29-counselling/",
+     "Free financial and social counselling."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "german",
+    "german course",
+    "language",
+    "learn german",
+    "deutsch",
+    "dsh",
+    "testdaf",
+    "tandem",
+    "language course"
+   ],
+   "results": [
+    [
+     "04-everyday-life/35-learning-german/",
+     "Ways to learn and practise German."
+    ],
+    [
+     "03-university-services/26-language-centre/",
+     "Courses at the Leibniz Language Centre."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "stress",
+    "depression",
+    "anxiety",
+    "mental health",
+    "lonely",
+    "loneliness",
+    "homesick",
+    "counselling",
+    "therapy",
+    "psychologist",
+    "burnout",
+    "overwhelmed"
+   ],
+   "results": [
+    [
+     "03-university-services/29-counselling/",
+     "Free academic, psychological and social counselling at the university and Studentenwerk."
+    ],
+    [
+     "06-student-community/51-events-networking/",
+     "Meet other students."
+    ],
+    [
+     "04-everyday-life/33-doctor-pharmacy/",
+     "See a doctor if you need medical help."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "family",
+    "spouse",
+    "wife",
+    "husband",
+    "partner",
+    "children",
+    "kids",
+    "child",
+    "bring family",
+    "familiennachzug"
+   ],
+   "results": [
+    [
+     "01-arriving-in-hannover/11-family-reunification/",
+     "Bringing your spouse and children: requirements and timing."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "exam",
+    "exams",
+    "fail",
+    "failed",
+    "retake",
+    "resit",
+    "deadline missed",
+    "grade",
+    "prüfung",
+    "pruefung",
+    "plagiarism"
+   ],
+   "results": [
+    [
+     "02-starting-your-studies/18-exams/",
+     "Exam registration, retakes, academic rules and study support."
+    ],
+    [
+     "03-university-services/29-counselling/",
+     "Study counselling if you are struggling."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "change programme",
+    "change course",
+    "withdraw",
+    "drop out",
+    "exmatriculation",
+    "leave of absence",
+    "urlaubssemester",
+    "stop studying",
+    "switch degree"
+   ],
+   "results": [
+    [
+     "02-starting-your-studies/19-leave-change-withdrawal/",
+     "Leave of absence, changing programme and withdrawing."
+    ],
+    [
+     "01-arriving-in-hannover/10-residence-permit/",
+     "Check what this means for your residence permit."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "graduate",
+    "after graduation",
+    "blue card",
+    "stay in germany",
+    "job seeker",
+    "18 months",
+    "permanent residence",
+    "settlement permit"
+   ],
+   "results": [
+    [
+     "05-work-finance-career/46-after-graduation/",
+     "Staying after your degree: job-seeker permit, EU Blue Card and permanent residence."
+    ],
+    [
+     "05-work-finance-career/47-leaving-germany/",
+     "Leaving Germany: deregistering and closing contracts."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "leave",
+    "leaving",
+    "abmeldung",
+    "deregister",
+    "moving out",
+    "go home",
+    "go back"
+   ],
+   "results": [
+    [
+     "05-work-finance-career/47-leaving-germany/",
+     "Finishing your studies and leaving Germany: Abmeldung step by step."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "translation",
+    "translate",
+    "certified copy",
+    "beglaubigung",
+    "beglaubigte",
+    "apostille",
+    "legalisation",
+    "documents",
+    "passport",
+    "transcript"
+   ],
+   "results": [
+    [
+     "07-resources/66-documents-translations-certified-copies/",
+     "Certified translations, certified copies and which documents you need."
+    ],
+    [
+     "01-arriving-in-hannover/01-application-uni-assist/",
+     "Recognition of your certificates."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "scam",
+    "fraud",
+    "legal help",
+    "lawyer",
+    "rights",
+    "complaint",
+    "consumer",
+    "rechtsberatung",
+    "unfair",
+    "cheated",
+    "dispute"
+   ],
+   "results": [
+    [
+     "07-resources/67-consumer-rights-legal-help/",
+     "Consumer rights, scams and free legal help."
+    ],
+    [
+     "03-university-services/23-studentenwerk/",
+     "Studentenwerk legal advice."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "food",
+    "halal",
+    "kosher",
+    "vegan",
+    "vegetarian",
+    "mensa",
+    "canteen",
+    "lunch",
+    "cheap food",
+    "pray",
+    "prayer",
+    "mosque",
+    "church",
+    "religion"
+   ],
+   "results": [
+    [
+     "03-university-services/28-mensa/",
+     "Canteens and cafés: menus, prices and payment."
+    ],
+    [
+     "08-by-nationality/64-religion-food-communities/",
+     "Religion, food and your home community."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "refugee",
+    "asylum",
+    "ukraine",
+    "protection",
+    "protection status",
+    "geflüchtet"
+   ],
+   "results": [
+    [
+     "08-by-nationality/63-refugees-protection-status/",
+     "Rules for refugees, people with protection status and students from Ukraine."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "sanctions",
+    "iran",
+    "russia",
+    "belarus",
+    "payment restrictions",
+    "transfer money",
+    "swift"
+   ],
+   "results": [
+    [
+     "08-by-nationality/62-sanctions-payment-restrictions/",
+     "Banking and currency restrictions: what works and what does not."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "start",
+    "first week",
+    "new",
+    "just arrived",
+    "where do i start",
+    "checklist",
+    "todo",
+    "to do",
+    "arrive",
+    "arrival"
+   ],
+   "results": [
+    [
+     "07-resources/54-checklist/",
+     "The ordered checklist: before arrival, first week, first month, first semester."
+    ],
+    [
+     "01-arriving-in-hannover/05-anmeldung/",
+     "Your first official task: register your address."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "friends",
+    "meet people",
+    "community",
+    "clubs",
+    "groups",
+    "buddy",
+    "study buddy",
+    "events",
+    "social"
+   ],
+   "results": [
+    [
+     "06-student-community/48-international-programmes-luh/",
+     "Study-Buddy and other programmes for international students."
+    ],
+    [
+     "06-student-community/49-international-groups/",
+     "International and country-based student groups."
+    ],
+    [
+     "06-student-community/51-events-networking/",
+     "Events and networking."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "driving",
+    "driving licence",
+    "driver's license",
+    "drivers license",
+    "führerschein",
+    "fuehrerschein",
+    "car"
+   ],
+   "results": [
+    [
+     "04-everyday-life/38-driving-licence/",
+     "Using or converting a foreign driving licence."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "travel",
+    "trip",
+    "holiday",
+    "schengen",
+    "europe",
+    "vacation",
+    "visit abroad"
+   ],
+   "results": [
+    [
+     "04-everyday-life/39-travel-schengen/",
+     "Travelling in Europe with a residence permit."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "waste",
+    "trash",
+    "recycling",
+    "pfand",
+    "bottle",
+    "noise",
+    "quiet hours",
+    "ruhezeit",
+    "house rules",
+    "neighbours"
+   ],
+   "results": [
+    [
+     "04-everyday-life/36-waste-house-rules/",
+     "Waste separation, Pfand and house rules."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "groceries",
+    "supermarket",
+    "aldi",
+    "lidl",
+    "shopping",
+    "cheap",
+    "discount",
+    "hausmarke"
+   ],
+   "results": [
+    [
+     "04-everyday-life/31-shopping/",
+     "Supermarkets, discounts and saving money."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "internship",
+    "career",
+    "cv",
+    "resume",
+    "job fair",
+    "career service",
+    "praktikum"
+   ],
+   "results": [
+    [
+     "05-work-finance-career/45-career-service/",
+     "University career service and internships."
+    ],
+    [
+     "05-work-finance-career/41-job-search-cv/",
+     "Job search and your German CV."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "business",
+    "startup",
+    "start-up",
+    "freelance",
+    "self-employed",
+    "company",
+    "entrepreneur"
+   ],
+   "results": [
+    [
+     "05-work-finance-career/44-starting-business/",
+     "Starting a business or freelancing as an international student."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "moodle",
+    "stud.ip",
+    "studip",
+    "email",
+    "e-mail",
+    "login",
+    "account university",
+    "vpn",
+    "wlan",
+    "eduroam",
+    "online systems"
+   ],
+   "results": [
+    [
+     "02-starting-your-studies/17-online-systems/",
+     "University login, email, Stud.IP, Moodle and other systems."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "timetable",
+    "courses",
+    "modules",
+    "credits",
+    "ects",
+    "choose courses",
+    "study plan",
+    "schedule"
+   ],
+   "results": [
+    [
+     "02-starting-your-studies/16-study-structure/",
+     "Programme structure, choosing courses and building your timetable."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "glossary",
+    "word",
+    "meaning",
+    "translate german",
+    "what does",
+    "term",
+    "vocabulary"
+   ],
+   "results": [
+    [
+     "07-resources/53-glossary/",
+     "German–English glossary of administrative and university terms."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "contribute",
+    "github",
+    "edit",
+    "suggest",
+    "report error",
+    "broken link",
+    "experience"
+   ],
+   "results": [
+    [
+     "07-resources/68-github-guide/",
+     "Step-by-step GitHub guide for contributing."
+    ],
+    [
+     "07-resources/57-contribute-experiences/",
+     "Suggest changes or share your experience."
+    ]
+   ]
+  },
+  {
+   "words": [
+    "pdf",
+    "download",
+    "offline",
+    "print",
+    "copy",
+    "licence",
+    "license",
+    "copyleft"
+   ],
+   "results": [
+    [
+     "09-download/70-download-pdf/",
+     "Download the whole handbook as one PDF."
+    ],
+    [
+     "09-download/69-free-copyleft/",
+     "What free and copyleft mean for this handbook."
+    ]
+   ]
+  }
+ ]
+}

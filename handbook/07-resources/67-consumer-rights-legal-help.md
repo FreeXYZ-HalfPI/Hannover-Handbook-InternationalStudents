@@ -19,7 +19,7 @@
 > This page is general information, not legal advice. In any serious dispute, get help from one of the free advice services below before you pay money or sign anything.
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-11-28 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-26 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -56,7 +56,7 @@ Unwanted contracts, auto-renewing subscriptions, instalment purchases, deposits 
 
 1.  **Consumer advice centre of Lower Saxony (Verbraucherzentrale):** contracts, subscriptions, energy, money matters; **free phone advice**, in-person advice by online appointment ([Verbraucherzentrale – Hannover advice centre](https://www.verbraucherzentrale-niedersachsen.de/beratungsstellen/beratungsstelle-hannover-121455?page=1)).
 2.  **Legal Clinic of the LUH Faculty of Law:** **free, out-of-court legal advice** for students of all LUH faculties, given by law students supervised by experienced lawyers ([Legal Clinic Hannover](https://www.jura.uni-hannover.de/de/legalclinic)).
-3.  **Studentenwerk Hannover:** **free legal advice** for international students ([hannover.de – Services for international students](https://www.hannover.de/Wirtschaft-Wissenschaft/Wissenschaft/Studieren-in-Hannover/Internationales/Service-f%C3%BCr-ausl%C3%A4ndische-Studierende)); social counselling by online appointment ([Studentenwerk – Advice](https://www.studentenwerk-hannover.de/beratung/uebersicht)). → [23. Studentenwerk](../03-university-services/23-studentenwerk.md)
+3.  **Studentenwerk Hannover:** **free legal advice** for international students ([Studentenwerk – Legal advice](https://www.studentenwerk-hannover.de/en/advice/legal-advice)); social counselling by online appointment ([Studentenwerk – Advice](https://www.studentenwerk-hannover.de/beratung/uebersicht)). → [23. Studentenwerk](../03-university-services/23-studentenwerk.md)
 4.  **AStA:** advice for international students, including employment law. → [24. AStA](../03-university-services/24-asta.md)
 
 ### F) Theft, threats and fraud
@@ -86,16 +86,16 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [§ 540 BGB](https://www.gesetze-im-internet.de/bgb/__540.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
-| 2 | [§ 312g BGB](https://www.gesetze-im-internet.de/bgb/__312g.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
-| 3 | [§ 355 BGB](https://www.gesetze-im-internet.de/bgb/__355.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
-| 4 | [§ 692 ZPO](https://www.gesetze-im-internet.de/zpo/__692.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
-| 5 | [§ 31 ZKG](https://www.gesetze-im-internet.de/zkg/__31.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
-| 6 | [Verbraucherzentrale – Hannover advice centre](https://www.verbraucherzentrale-niedersachsen.de/beratungsstellen/beratungsstelle-hannover-121455?page=1) | Verbraucherzentrale Niedersachsen | 2026-11-28 | ✅ Opened |
-| 7 | [Legal Clinic Hannover](https://www.jura.uni-hannover.de/de/legalclinic) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 8 | [hannover.de – Services for international students](https://www.hannover.de/Wirtschaft-Wissenschaft/Wissenschaft/Studieren-in-Hannover/Internationales/Service-f%C3%BCr-ausl%C3%A4ndische-Studierende) | City and Region of Hannover | 2026-11-28 | ✅ Opened |
-| 9 | [Studentenwerk – Advice](https://www.studentenwerk-hannover.de/beratung/uebersicht) | Studentenwerk Hannover | 2026-11-28 | ✅ Opened |
-| 10 | [Lower Saxony police online station](https://www.onlinewache.polizei.niedersachsen.de/) | onlinewache.polizei.niedersachsen.de | 2026-11-28 | ✅ Opened |
+| 1 | [§ 540 BGB](https://www.gesetze-im-internet.de/bgb/__540.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 2 | [§ 312g BGB](https://www.gesetze-im-internet.de/bgb/__312g.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 3 | [§ 355 BGB](https://www.gesetze-im-internet.de/bgb/__355.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 4 | [§ 692 ZPO](https://www.gesetze-im-internet.de/zpo/__692.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 5 | [§ 31 ZKG](https://www.gesetze-im-internet.de/zkg/__31.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 6 | [Verbraucherzentrale – Hannover advice centre](https://www.verbraucherzentrale-niedersachsen.de/beratungsstellen/beratungsstelle-hannover-121455?page=1) | Verbraucherzentrale Niedersachsen | 2026-12-18 | ✅ Opened |
+| 7 | [Legal Clinic Hannover](https://www.jura.uni-hannover.de/de/legalclinic) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 8 | [Studentenwerk – Legal advice](https://www.studentenwerk-hannover.de/en/advice/legal-advice) | Studentenwerk Hannover | 2026-12-18 | ✅ Opened |
+| 9 | [Studentenwerk – Advice](https://www.studentenwerk-hannover.de/beratung/uebersicht) | Studentenwerk Hannover | 2026-12-18 | ✅ Opened |
+| 10 | [Lower Saxony police online station](https://www.onlinewache.polizei.niedersachsen.de/) | onlinewache.polizei.niedersachsen.de | 2026-12-18 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 
