@@ -56,6 +56,16 @@ The cards under *News* on the website's home page come from [handbook/news](hand
 
 By opening an issue or pull request you agree that your contribution is released under this repository's copyleft license (**GNU GPL v3 or later**). Only submit text you wrote yourself or may release freely; don't copy text from other websites — summarise and link the source.
 
+## Versioning (Semantic Versioning 2.0.0)
+
+The handbook follows [Semantic Versioning](https://semver.org): `vMAJOR.MINOR.PATCH`. Given a version number, increment the:
+
+1. **MAJOR** version when you make incompatible changes — a new structure of the handbook (sections renumbered or removed, page numbers that readers rely on change) or a change of licence;
+2. **MINOR** version when you add functionality in a backward-compatible way — a new page, section or website feature (e.g. news pages, a new search);
+3. **PATCH** version when you make backward-compatible fixes — corrected facts, amounts, deadlines, broken links, typos.
+
+Pre-release labels such as `v1.4.0-rc.1` may be used before a release. Both handbooks (Persian and English) use the same version number. The current version is written in the README (*Current version*) and in the heading of the newest [CHANGELOG](CHANGELOG.md) entry; the *Latest release* line shows the last published release.
+
 ## Cutting a release (maintainers)
 
 1. Update the CHANGELOG and run `python3 tools/build_pdf.py`.
