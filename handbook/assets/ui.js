@@ -64,6 +64,35 @@
     box.appendChild(more);
     /* Outside .md-search-result: the theme's arrow keys move through every link in there. */
     result.parentNode.insertBefore(box, result);
+
+    /* A sense of the search at work (same as the Persian handbook): while the reader pastes or
+       picks a whole phrase, a thin moving bar and three shimmering rows with "Searching…";
+       shortly after, the results come in one after another (search.css). Typing letter by
+       letter shows the results at once. */
+    var loading = el("div", "isl-loading");
+    loading.setAttribute("role", "status");
+    loading.appendChild(el("p", "isl-loading__label", "Searching…"));
+    for (var r = 0; r < 3; r++) {
+      var row = el("div", "isl-loading__row");
+      row.appendChild(el("span", "isl-loading__line"));
+      row.appendChild(el("span", "isl-loading__line isl-loading__line--short"));
+      loading.appendChild(row);
+    }
+    result.parentNode.insertBefore(loading, result);
+    var wrap = result.closest(".md-search__inner") || document.body, timer = null;
+    input().addEventListener("input", function (event) {
+      clearTimeout(timer); timer = null;
+      wrap.classList.remove("isl-searching", "isl-reveal");
+      var whole = !event.inputType || /FromPaste|FromDrop|Replacement|FromYank/.test(event.inputType);
+      if (!input().value.trim() || !whole) return;
+      wrap.classList.add("isl-searching");
+      timer = setTimeout(function () {
+        timer = null;
+        wrap.classList.remove("isl-searching");
+        void wrap.offsetWidth;  /* restart the reveal animation */
+        wrap.classList.add("isl-reveal");
+      }, 1100);
+    });
   }
 
   /* Closing: mark the moment for half a second, so search.css can fold the results up and
