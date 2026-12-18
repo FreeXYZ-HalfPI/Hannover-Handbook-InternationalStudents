@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ Last updated: ⁦2026-12-07⁩
+> ### 🗓️ Last updated: ⁦2026-12-18⁩
 >
 > Stay informed about changes: [changelog](../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -36,6 +36,7 @@ Most pages apply to **every** international student. Where rules differ by natio
 - **Looking for a phone number or address?** → [55. Official links and contacts](07-resources/55-contacts.md)
 - **Don't understand a German term?** → [53. German–English glossary](07-resources/53-glossary.md)
 - **Looking for something specific?** → [🔎 Search both handbooks](../search/index.html) (open the file in your browser) or run `python3 tools/search.py "your words"`
+- **Want to explore the city on a small budget?** → [71. Map of Hannover for students](06-student-community/71-hannover-student-map.md)
 - **Quick question?** → [56. FAQ](07-resources/56-faq.md)
 - **What's due this month?** → [65. Annual student calendar](07-resources/65-annual-calendar.md)
 - **Signed something you regret, or need free legal help?** → [67. Consumer rights and free legal help](07-resources/67-consumer-rights-legal-help.md)
@@ -136,6 +137,7 @@ The last review date of each page is in the green box at the top.
 - [50. Volunteering](06-student-community/50-volunteering.md)
 - [51. Events, networking and meeting other students](06-student-community/51-events-networking.md)
 - [52. Student representation](06-student-community/52-student-representation.md)
+- [71. Map of Hannover for students — free and cheap places](06-student-community/71-hannover-student-map.md)
 
 ### [Section 7 — Resources & Appendices](07-resources/README.md)
 
