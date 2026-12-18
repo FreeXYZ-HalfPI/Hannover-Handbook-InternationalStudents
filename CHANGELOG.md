@@ -10,6 +10,7 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 Version **1.5.0** (MINOR: a new page; existing page numbers are unchanged).
 
 - **New page 71 — Map of Hannover for Students** (section 6): a simple schematic map of the city with 13 numbered places — free or under-€5 spots, museums that are free on Fridays, student discounts, and language cafés (Sprachcafé) for meeting locals. It does not replace Google Maps: every place links to Google Maps. Prices and hours come from official pages; uncertain items are marked ⚠️.
+- **A «City map» button** on the website's home page, next to «Where do I start?» and the PDF download, opens this page.
 - New tool `tools/build_map.py` draws the map (`handbook/images/hannover-student-map.svg`); the same file is used in the Persian handbook (page 69).
 - The page is linked from the section 6 list, the handbook contents, search and `REVIEWERS.md`.
 
