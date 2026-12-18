@@ -5,7 +5,9 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
-## Unreleased — compact search like the Persian handbook (next: v1.4.0, MINOR)
+## 2026-12-18 — v1.4.0: compact search like the Persian handbook
+
+Version **1.4.0** (MINOR). Also includes everything of v1.3.1 below (it was never published on its own).
 
 - **Search results look like the Persian handbook's** (`handbook/assets/search-en.js`, `handbook/assets/ui.js`): at most five results, each a title and one line (the sentence that contains your word, otherwise the page's description) instead of long snippets; the home page is dropped when other pages match; the line above says «5 relevant results»; and while a pasted or picked phrase is searched, a short «Searching…» animation shows before the results come in one by one. Typing letter by letter shows results at once.
 - Comparison of the two sites (2026-12-18): site code (`site.css`, `ui.js`, `mkdocs_hooks.py`, overrides) is the same apart from language, text direction, arrow direction, the sixth situation card «Which rules apply to me?» and Section 8 (by nationality instead of the association). The Persian-only search helpers (German words in Persian letters, people and doctors by name) have no English counterpart.
@@ -22,6 +24,7 @@ PATCH release (fixes and maintenance only). Everything was re-checked: both site
 
 | Version | Date | Bump | What it contained |
 |---|---|---|---|
+| **v1.4.0** | 2026-12-18 | MINOR | Compact search results like the Persian handbook (includes v1.3.1) |
 | **v1.3.1** | 2026-12-18 | PATCH | Full repository check, Minijob limit 2027, tooling updates |
 | **v1.3.0** | 2026-12-18 | MINOR | New website design, a page for every news item, Section 9 (download, copyleft), need-based search, a hardened link check, links re-checked (entries of 2026-12-07 and 2026-12-18) |
 | **v1.2.0** | 2026-11-28 | MINOR | Contributors list; links re-checked; version number aligned with the Persian handbook |
