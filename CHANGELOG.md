@@ -5,7 +5,9 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
-## Unreleased — mobile layout fixes (next: v1.4.1, PATCH)
+## 2026-12-18 — v1.4.1: mobile layout fixes
+
+Version **1.4.1** (PATCH).
 
 UI/UX check of both sites at 320, 360, 375, 414 and 768 px on every page (84 English, 82 Persian pages):
 
@@ -33,6 +35,7 @@ PATCH release (fixes and maintenance only). Everything was re-checked: both site
 
 | Version | Date | Bump | What it contained |
 |---|---|---|---|
+| **v1.4.1** | 2026-12-18 | PATCH | Mobile layout fixes (footer, section cards, news page) |
 | **v1.4.0** | 2026-12-18 | MINOR | Compact search results like the Persian handbook (includes v1.3.1) |
 | **v1.3.1** | 2026-12-18 | PATCH | Full repository check, Minijob limit 2027, tooling updates |
 | **v1.3.0** | 2026-12-18 | MINOR | New website design, a page for every news item, Section 9 (download, copyleft), need-based search, a hardened link check, links re-checked (entries of 2026-12-07 and 2026-12-18) |
