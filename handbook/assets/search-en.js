@@ -3,10 +3,11 @@
    typing "sick", "flat" or "tax" shows the pages that answer it first (assets/search-intents.json),
    each with one line written for that need, and ordinary page results get a one-line
    description (assets/search-summaries.json, built from each page's Purpose section by
-   tools/search_hooks.py). */
+   tools/search_hooks.py). Results are kept short like the Persian handbook's: at most five,
+   each a title and one line (the sentence with the searched word, else the page's description). */
 (function () {
   var intents = [], summaries = {}, titles = {};
-  var MAX_INTENT = 3;
+  var MAX_INTENT = 3, MAX_RESULTS = 5;
 
   function siteRoot() { return new URL(window.__md_scope || ".", location.href); }
   function squash(text) { return String(text || "").toLowerCase().replace(/[\s\-_.'’]+/g, ""); }
@@ -75,17 +76,55 @@
       }
     }
     list.querySelectorAll(":scope > [data-isl-intent] a").forEach(function (a) { taken.push(keyOf(a.getAttribute("href"))); });
-    list.querySelectorAll(":scope > .md-search-result__item:not([data-isl-intent])").forEach(function (item) {
+    var words = typed.toLowerCase().split(/[\s\-]+/).filter(function (w) { return w.length > 1; });
+    var items = Array.prototype.slice.call(list.querySelectorAll(":scope > .md-search-result__item:not([data-isl-intent])"));
+    items.forEach(function (item) {
       var link = item.querySelector("a.md-search-result__link");
-      if (!link) return;
+      if (!link) { return; }
       var key = keyOf(link.getAttribute("href"));
       /* a page already shown for the need is not repeated */
       if (taken.indexOf(key) >= 0) { item.remove(); return; }
-      var article = item.querySelector("article");
-      if (article && summaries[key] && !article.querySelector(".isl-hit__summary") && !article.querySelector(".md-search-result__teaser")) {
-        article.appendChild(el("p", "isl-hit__summary", summaries[key]));
-      }
+      /* the home page is only a table of contents: no answer when there are others */
+      if (key === "" && list.children.length > 1) { item.remove(); return; }
+      compact(item, link, key, words);
     });
+    var rows = list.querySelectorAll(":scope > .md-search-result__item");
+    for (var i = rows.length - 1; i >= MAX_RESULTS; i--) rows[i].remove();
+    var meta = document.querySelector(".md-search-result__meta");
+    var shown = list.querySelectorAll(":scope > .md-search-result__item").length;
+    if (meta && shown) {
+      var label = shown === 1 ? "Most relevant result" : shown + " relevant results";
+      if (meta.textContent !== label) meta.textContent = label;
+    }
+  }
+
+  /* One row = the page's title and one line: the sentence that contains a searched word
+     (from the page itself), otherwise the page's description. */
+  function compact(item, link, key, words) {
+    if (item.dataset.islTidy) return;
+    var title = (item.querySelector("article h1") || link).textContent.trim();
+    var text = "";
+    item.querySelectorAll("article").forEach(function (a, n) { if (n) text += " " + a.textContent; });
+    text = text.replace(/\s+/g, " ").trim();
+    var line = "", lower = text.toLowerCase();
+    for (var i = 0; i < words.length && !line; i++) {
+      var at = lower.indexOf(words[i]);
+      if (at < 0) continue;
+      var from = Math.max(text.lastIndexOf(". ", at) + 2, at - 70), to = text.indexOf(". ", at);
+      if (to < 0 || to - from > 150) to = Math.min(text.length, from + 150);
+      line = (from > 0 ? "… " : "") + text.slice(from, to).trim() + (to < text.length ? "…" : "");
+    }
+    if (!line) line = summaries[key] || "";
+    var a = el("a", "md-search-result__link isl-hit");
+    a.href = link.getAttribute("href").split("?")[0];
+    a.tabIndex = -1;
+    var box = el("span", "isl-hit__text");
+    box.appendChild(el("span", "isl-hit__title", title));
+    if (line) box.appendChild(el("span", "isl-hit__summary", line));
+    a.appendChild(box);
+    item.textContent = "";
+    item.appendChild(a);
+    item.dataset.islTidy = "1";
   }
 
   var started = false;

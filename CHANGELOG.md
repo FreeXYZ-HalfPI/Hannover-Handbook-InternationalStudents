@@ -5,6 +5,11 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## Unreleased — compact search like the Persian handbook (next: v1.4.0, MINOR)
+
+- **Search results look like the Persian handbook's** (`handbook/assets/search-en.js`, `handbook/assets/ui.js`): at most five results, each a title and one line (the sentence that contains your word, otherwise the page's description) instead of long snippets; the home page is dropped when other pages match; the line above says «5 relevant results»; and while a pasted or picked phrase is searched, a short «Searching…» animation shows before the results come in one by one. Typing letter by letter shows results at once.
+- Comparison of the two sites (2026-12-18): site code (`site.css`, `ui.js`, `mkdocs_hooks.py`, overrides) is the same apart from language, text direction, arrow direction, the sixth situation card «Which rules apply to me?» and Section 8 (by nationality instead of the association). The Persian-only search helpers (German words in Persian letters, people and doctors by name) have no English counterpart.
+
 ## 2026-12-18 — v1.3.1: full repository check, Minijob limit 2027
 
 PATCH release (fixes and maintenance only). Everything was re-checked: both sites build with `mkdocs build --strict`; all 13,000+ links in the built site and all relative Markdown links resolve (the only exceptions are the placeholder examples in CONTRIBUTING and TEMPLATE); all Python and shell tools parse; all JSON files are valid; 396 external links answer 200 or are on the bot-blocking list.
