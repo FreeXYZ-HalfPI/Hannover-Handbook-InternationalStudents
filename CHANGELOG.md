@@ -5,6 +5,15 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## Unreleased — mobile layout fixes (next: v1.4.1, PATCH)
+
+UI/UX check of both sites at 320, 360, 375, 414 and 768 px on every page (84 English, 82 Persian pages):
+
+- **Footer links** («Stay informed», Telegram, GitHub) were wider than a phone screen in English and made every page scroll sideways by about 80 px; they now wrap.
+- **Section start pages** (card grid) and the **news page** (card footer with «Source» and «Deadline») overflowed on 320 px phones; the grid columns can now shrink and the footer wraps.
+- The same CSS fixes are in the Persian handbook (`handbook/assets/site.css`), which had no visible overflow but shares the rules.
+- After the fixes: no page scrolls sideways at any of those widths, on either site.
+
 ## 2026-12-18 — v1.4.0: compact search like the Persian handbook
 
 Version **1.4.0** (MINOR). Also includes everything of v1.3.1 below (it was never published on its own).
