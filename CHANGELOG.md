@@ -5,7 +5,9 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
-## 2026-12-18 — Links re-checked, smarter search
+## 2026-12-18 — v1.3.0: links re-checked, smarter search
+
+Version **1.3.0** (MINOR: new site design, news pages, Section 9 and need-based search since v1.2.0; no pages renumbered). Includes the entries of 2026-12-07 and 2026-12-18 below.
 
 Brought over from the Persian handbook's latest version.
 
