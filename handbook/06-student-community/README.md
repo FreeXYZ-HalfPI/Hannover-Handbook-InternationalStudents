@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ Last updated: ⁦2026-10-24⁩
+> ### 🗓️ Last updated: ⁦2026-12-18⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -27,3 +27,5 @@ Programmes for international students, student groups, volunteering and student 
 - [50. Volunteering](50-volunteering.md) — volunteering at the university and in the city
 - [51. Events and networking](51-events-networking.md) — Erstival, O-Woche, Start Smart and networking
 - [52. Student representation](52-student-representation.md) — StuRa, AStA, Fachschaften and elections
+- [71. Map of Hannover for students](71-hannover-student-map.md) — overview map with Google Maps links: free places, museums and language cafés
+- [71. Map of Hannover for students](71-hannover-student-map.md) — overview map with Google Maps links: free places, museums and language cafés
