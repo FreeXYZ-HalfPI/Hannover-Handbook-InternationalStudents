@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-11-28 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-26 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -56,15 +56,15 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 2 | [Hochschulsport – Sports programmes](https://www.hochschulsport-hannover.de/en/sports-programs/) | Hochschulsport Hannover | 2026-11-28 | ✅ Opened |
-| 3 | [Hochschulsport](https://www.hochschulsport-hannover.de/en/university-sports-department/about-us) | Hochschulsport Hannover | 2026-11-28 | ✅ Opened |
-| 4 | [Studentenwerk – Save money](https://www.studentenwerk-hannover.de/en/money/save-money) | Studentenwerk Hannover | 2026-11-28 | ✅ Opened |
-| 5 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 6 | [staatstheater-hannover.de](https://www.staatstheater-hannover.de/) | Staatstheater Hannover | 2026-11-28 | ✅ Opened |
-| 7 | [Campus and city](https://www.uni-hannover.de/en/universitaet/campus-und-stadt) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 8 | [hannover.de events calendar](https://www.hannover.de/Veranstaltungskalender) | City and Region of Hannover | 2026-11-28 | ✅ Opened |
-| 9 | [Staatstheater – Ticket service](https://staatstheater-hannover.de/de_DE/kartenservice) | Staatstheater Hannover | 2026-11-28 | ✅ Opened |
+| 1 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 2 | [Hochschulsport – Sports programmes](https://www.hochschulsport-hannover.de/en/sports-programs/) | Hochschulsport Hannover | 2026-12-18 | ✅ Opened |
+| 3 | [Hochschulsport](https://www.hochschulsport-hannover.de/en/university-sports-department/about-us) | Hochschulsport Hannover | 2026-12-18 | ✅ Opened |
+| 4 | [Studentenwerk – Save money](https://www.studentenwerk-hannover.de/en/money/save-money) | Studentenwerk Hannover | 2026-12-18 | ✅ Opened |
+| 5 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 6 | [staatstheater-hannover.de](https://www.staatstheater-hannover.de/) | Staatstheater Hannover | 2026-12-18 | ✅ Opened |
+| 7 | [Campus and city](https://www.uni-hannover.de/en/universitaet/campus-und-stadt) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 8 | [hannover.de events calendar](https://www.hannover.de/Veranstaltungskalender) | City and Region of Hannover | 2026-12-18 | ✅ Opened |
+| 9 | [Staatstheater – Ticket service](https://staatstheater-hannover.de/de_DE/kartenservice) | Staatstheater Hannover | 2026-12-18 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

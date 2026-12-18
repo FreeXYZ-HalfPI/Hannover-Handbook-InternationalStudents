@@ -19,7 +19,7 @@
 > This page is general information, not legal advice. Your rights depend on your exact status. Before changing anything (e.g. switching to a student permit), get independent legal advice.
 
 > [!TIP]
-> **Last reviewed:** 2026-11-03 · **Section:** [Section 8 — Information by Nationality](README.md) · **Sources accessed:** 2026-11-28 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-11-03 · **Section:** [Section 8 — Information by Nationality](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -64,19 +64,19 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [LUH – Information for refugees](https://www.uni-hannover.de/en/studium/beratung-hilfe/gefluechtete) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 2 | [hannover.de – Support for Ukrainian students and researchers](https://www.hannover.de/Fl%C3%BCchtlinge-in-Stadt-und-Region-Hannover/Meldungsarchiv/Unterst%C3%BCtzung-f%C3%BCr-ukrainische-Studierende-und-Forschende) | City and Region of Hannover | 2026-11-28 | ✅ Opened |
-| 3 | [Study in Germany (DAAD) – Information for refugees](https://www.study-in-germany.com/en/plan-your-studies/special-circumstances/refugees/) | DAAD | 2026-11-28 | ✅ Opened |
-| 4 | [Niedersächsisches Studienkolleg](https://www.stk.uni-hannover.de/) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 5 | [§ 8 BAföG – eligible foreign nationals](https://www.gesetze-im-internet.de/baf_g/__8.html) | Federal Ministry of Justice (law text) | 2026-11-28 | ✅ Opened |
-| 6 | [asyl.net – Extension of Ukraine residence permits](https://www.asyl.net/view/verlaengerung-der-ukraine-aufenthaltserlaubnis-fortgeltungsverordnung) | asyl.net — unofficial / secondary source | 2026-11-28 | ✅ Opened |
-| 7 | [Germany4Ukraine – Help portal](https://www.germany4ukraine.de/hilfeportal-en) | germany4ukraine.de | 2026-11-28 | ✅ Opened |
-| 8 | [hannover.de – Refugee Law Clinic at the Faculty of Law (2020 report)](https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Wirtschaft-Wissenschaft-2020/Migration-%E2%80%93-Perspektiven-der-Forschung) | City and Region of Hannover | 2026-11-28 | ✅ Opened |
-| 9 | [Flüchtlingsrat Niedersachsen](https://www.nds-fluerat.org/) | nds-fluerat.org | 2026-11-28 | ✅ Opened |
-| 10 | [Humboldt Foundation – Philipp Schwartz Initiative](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/philipp-schwartz-initiative) | humboldt-foundation.de | 2026-11-28 | ✅ Opened |
-| 11 | [NTFN](https://www.ntfn.de/) | ntfn.de | 2026-11-28 | ✅ Opened |
-| 12 | [LUH](https://www.uni-hannover.de/studium/vor-dem-studium/bewerbung-zulassung/voraussetzungen-zum-studium/sprachnachweise) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
-| 13 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-11-28 | ✅ Opened |
+| 1 | [LUH – Information for refugees](https://www.uni-hannover.de/en/studium/beratung-hilfe/gefluechtete) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 2 | [hannover.de – Support for Ukrainian students and researchers](https://www.hannover.de/Fl%C3%BCchtlinge-in-Stadt-und-Region-Hannover/Meldungsarchiv/Unterst%C3%BCtzung-f%C3%BCr-ukrainische-Studierende-und-Forschende) | City and Region of Hannover | 2026-12-18 | ✅ Opened |
+| 3 | [Study in Germany (DAAD) – Information for refugees](https://www.study-in-germany.com/en/plan-your-studies/special-circumstances/refugees/) | DAAD | 2026-12-18 | ✅ Opened |
+| 4 | [Niedersächsisches Studienkolleg](https://www.stk.uni-hannover.de/) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 5 | [§ 8 BAföG – eligible foreign nationals](https://www.gesetze-im-internet.de/baf_g/__8.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 6 | [asyl.net – Extension of Ukraine residence permits](https://www.asyl.net/view/verlaengerung-der-ukraine-aufenthaltserlaubnis-fortgeltungsverordnung) | asyl.net — unofficial / secondary source | 2026-12-18 | ✅ Opened |
+| 7 | [Germany4Ukraine – Help portal](https://www.germany4ukraine.de/hilfeportal-en) | germany4ukraine.de | 2026-12-18 | ✅ Opened |
+| 8 | [hannover.de – Refugee Law Clinic at the Faculty of Law (2020 report)](https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Wirtschaft-Wissenschaft-2020/Migration-%E2%80%93-Perspektiven-der-Forschung) | City and Region of Hannover | 2026-12-18 | ✅ Opened |
+| 9 | [Flüchtlingsrat Niedersachsen](https://www.nds-fluerat.org/) | nds-fluerat.org | 2026-12-18 | ✅ Opened |
+| 10 | [Humboldt Foundation – Philipp Schwartz Initiative](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/philipp-schwartz-initiative) | humboldt-foundation.de | 2026-12-18 | ✅ Opened |
+| 11 | [NTFN](https://www.ntfn.de/) | ntfn.de | 2026-12-18 | ✅ Opened |
+| 12 | [LUH](https://www.uni-hannover.de/studium/vor-dem-studium/bewerbung-zulassung/voraussetzungen-zum-studium/sprachnachweise) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 13 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

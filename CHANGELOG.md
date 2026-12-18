@@ -5,6 +5,15 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## 2026-12-18 — Links re-checked, smarter search
+
+Brought over from the Persian handbook's latest version.
+
+- **Links re-checked:** 396 links; 390 answered 200 and 6 are on the bot-blocking list (esn.org, goethe.de, 116117.de, github.com/signup, LinkedIn, tiho-hannover.de) and open in a browser. Source access dates were refreshed on 68 pages (the *Last reviewed* date is unchanged: nobody re-read the pages).
+- **Three broken links fixed:** the Hausmarke card (page 31) now points to visit-hannover.com; free legal advice (page 67) to the Studentenwerk's legal-advice page; the EU Entry/Exit System (page 39) to `travel-europe.europa.eu/en/ees`.
+- **Search answers a need, not only a word** (`tools/search_hooks.py`, `handbook/assets/search-en.js`, `handbook/assets/search-intents.json`): typing «sick», «flat», «tax», «visa» and about 40 other everyday words shows the pages that answer that need first, each with a line written for it; every other result shows a one-line description taken from the page's *Purpose* section; text repeated on every page (disclaimer, key line, footer) is no longer indexed, so searches find real content. The Persian-only parts of the master's search (Persian spelling of German words, doctors and people by name) are not part of this version.
+- Search index rebuilt.
+
 ## 2026-12-07 — New site design, news pages, Section 9
 
 Ideas brought over from the Persian handbook's latest version (its changes of 2026-11-29 to 2026-12-05).
