@@ -41,7 +41,7 @@ This page explains the types of student jobs (HiWi, Werkstudent, Minijob) and th
 6.  **Types of jobs:**
     - **HiWi (studentische Hilfskraft):** student assistant at a university institute; ads on institute websites and the [university job page](https://www.uni-hannover.de/en/universitaet/stellenangebote-arbeit-an-der-uni).
     - **Werkstudent:** subject-related work at companies, usually at most 20 hours per week during the semester.
-    - **Minijob:** earnings up to **€603 per month** in 2026 (€7,236 per year) ([Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/W/werkstudentenprivileg.html); [Minijob-Zentrale](https://www.minijob-zentrale.de/DE/die-minijobs/minijob-mit-verdienstgrenze)).
+    - **Minijob:** earnings up to **€603 per month** in 2026 (€7,236 per year); **from 1 January 2027: €633 per month (€7,596 per year)**, because the minimum wage rises to €14.60 ([Deutsche Rentenversicherung – Minijob limit 2027](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261209_minijob_grenze_erhoeht)) ([Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/W/werkstudentenprivileg.html); [Minijob-Zentrale](https://www.minijob-zentrale.de/DE/die-minijobs/minijob-mit-verdienstgrenze)).
 7.  **Minimum wage:** €13.90 per hour in 2026, €14.60 from 1 January 2027 ([Federal Government – Minimum wage](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2365658)). This applies to everyone regardless of nationality.
 8.  **Social security number (Sozialversicherungsnummer):** issued automatically and free of charge with your first job subject to social insurance ([Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2024/240312-versicherungsnummernachweis)).
 9.  **Work is not enough to finance your studies:** the Ausländerbehörde expects your livelihood to be secured independently of a job. ℹ️
@@ -80,6 +80,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 8 | [Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2024/240312-versicherungsnummernachweis) | Deutsche Rentenversicherung | 2026-12-18 | ✅ Opened |
 | 9 | [AStA](https://www.asta-hannover.de/angebote-beratung/internationale-studierende) | AStA Hannover | 2026-12-18 | ✅ Opened |
 | 10 | [Faire Mobilität](https://www.faire-mobilitaet.de/en) | faire-mobilitaet.de | 2026-12-18 | ✅ Opened |
+| 11 | [Deutsche Rentenversicherung – Minijob limit 2027](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261209_minijob_grenze_erhoeht) | Deutsche Rentenversicherung | 2026-12-18 | ✅ Opened (states €633 per month from January 2027) |
 
 ## 7. Student experiences (unofficial)
 
