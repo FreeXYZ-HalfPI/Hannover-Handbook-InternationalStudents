@@ -5,10 +5,19 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## 2026-12-18 — v1.3.1: full repository check, Minijob limit 2027
+
+PATCH release (fixes and maintenance only). Everything was re-checked: both sites build with `mkdocs build --strict`; all 13,000+ links in the built site and all relative Markdown links resolve (the only exceptions are the placeholder examples in CONTRIBUTING and TEMPLATE); all Python and shell tools parse; all JSON files are valid; 396 external links answer 200 or are on the bot-blocking list.
+
+- **Page 40:** the Minijob limit rises to **€633 per month (€7,596 per year) on 1 January 2027** with the new minimum wage of €14.60 ([Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261209_minijob_grenze_erhoeht)). The page now says so next to the 2026 figure.
+- **Tooling:** `mkdocs-material` 9.6.23 → 9.8.3 (strict build checked); GitHub Actions `checkout`, `setup-python` and `upload-artifact` moved to v7. The Pages actions are unchanged. Note: Material for MkDocs reaches end of life on 5 May 2027; a move to its successor (Zensical) should be planned before then.
+- Search index rebuilt.
+
 ## Version history (Semantic Versioning)
 
 | Version | Date | Bump | What it contained |
 |---|---|---|---|
+| **v1.3.1** | 2026-12-18 | PATCH | Full repository check, Minijob limit 2027, tooling updates |
 | **v1.3.0** | 2026-12-18 | MINOR | New website design, a page for every news item, Section 9 (download, copyleft), need-based search, a hardened link check, links re-checked (entries of 2026-12-07 and 2026-12-18) |
 | **v1.2.0** | 2026-11-28 | MINOR | Contributors list; links re-checked; version number aligned with the Persian handbook |
 | **v1.1.1** | 2026-11-15 | MINOR (see note) | New look, official sources, reviewers, honest dates, PDF moved to Releases |
