@@ -5,6 +5,17 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## Version history (Semantic Versioning)
+
+| Version | Date | Bump | What it contained |
+|---|---|---|---|
+| **v1.3.0** | 2026-12-18 | MINOR | New website design, a page for every news item, Section 9 (download, copyleft), need-based search, a hardened link check, links re-checked (entries of 2026-12-07 and 2026-12-18) |
+| **v1.2.0** | 2026-11-28 | MINOR | Contributors list; links re-checked; version number aligned with the Persian handbook |
+| **v1.1.1** | 2026-11-15 | MINOR (see note) | New look, official sources, reviewers, honest dates, PDF moved to Releases |
+| **v1.0.0** | 2026-10-27 | first release | The handbook as first published (entries of 2026-10-24 to 2026-10-29) |
+
+Note: v1.1.0 of this repository was used by an empty first attempt and a released tag can never be reused, so the MINOR release of 2026-11-15 is v1.1.1. Rules: [CONTRIBUTING.md](CONTRIBUTING.md#versioning-semantic-versioning-200).
+
 ## 2026-12-18 — v1.3.0: links re-checked, smarter search
 
 Version **1.3.0** (MINOR: new site design, news pages, Section 9 and need-based search since v1.2.0; no pages renumbered). Includes the entries of 2026-12-07 and 2026-12-18 below.
