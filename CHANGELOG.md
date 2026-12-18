@@ -5,6 +5,14 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## 2026-12-18 — v1.5.0: map of Hannover for students
+
+Version **1.5.0** (MINOR: a new page; existing page numbers are unchanged).
+
+- **New page 71 — Map of Hannover for Students** (section 6): a simple schematic map of the city with 13 numbered places — free or under-€5 spots, museums that are free on Fridays, student discounts, and language cafés (Sprachcafé) for meeting locals. It does not replace Google Maps: every place links to Google Maps. Prices and hours come from official pages; uncertain items are marked ⚠️.
+- New tool `tools/build_map.py` draws the map (`handbook/images/hannover-student-map.svg`); the same file is used in the Persian handbook (page 69).
+- The page is linked from the section 6 list, the handbook contents, search and `REVIEWERS.md`.
+
 ## 2026-12-18 — v1.4.1: mobile layout fixes
 
 Version **1.4.1** (PATCH).
@@ -35,6 +43,7 @@ PATCH release (fixes and maintenance only). Everything was re-checked: both site
 
 | Version | Date | Bump | What it contained |
 |---|---|---|---|
+| **v1.5.0** | 2026-12-18 | MINOR | Page 71: map of Hannover for students (free and cheap places, language cafés, Google Maps links) |
 | **v1.4.1** | 2026-12-18 | PATCH | Mobile layout fixes (footer, section cards, news page) |
 | **v1.4.0** | 2026-12-18 | MINOR | Compact search results like the Persian handbook (includes v1.3.1) |
 | **v1.3.1** | 2026-12-18 | PATCH | Full repository check, Minijob limit 2027, tooling updates |
