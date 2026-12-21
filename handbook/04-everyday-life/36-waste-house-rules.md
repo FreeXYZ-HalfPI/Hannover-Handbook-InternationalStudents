@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-24 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -64,12 +64,12 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [hannover.de – Yellow bin](https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Service-2022/Aha-f%C3%BChrt-Gelbe-Tonne-ein) | City and Region of Hannover | 2026-12-18 | ✅ Opened |
-| 2 | [hannover.de – Yellow bag](https://www.hannover.de/Leben-in-der-Region-Hannover/Umwelt-Nachhaltigkeit/Abfall-Bodenschutz/Abfallentsorgung-und-%C3%BCberwachung/Entsorgung-von-Leichtverpackungen-Gelber-Sack) | City and Region of Hannover | 2026-12-18 | ✅ Opened |
-| 3 | [hannover.de](https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Service-2025/Gelbe-Tonne,-Rest%C2%ADm%C3%BCll%C2%ADtonne-und-Alt%C2%ADpapier%C2%ADtonne) | City and Region of Hannover | 2026-12-18 | ✅ Opened |
-| 4 | [aha – Glass](https://www.aha-region.de/abfaelle-und-wertstoffe/altglas) | aha – Region Hannover waste management | 2026-12-18 | ✅ Opened |
-| 5 | [aha – Bulky waste collection](https://www.aha-region.de/abfaelle-und-wertstoffe/sperrabfaelle/sperrabfallabholung) | aha – Region Hannover waste management | 2026-12-18 | ✅ Opened |
-| 6 | [aha-region.de](https://www.aha-region.de/) | aha – Region Hannover waste management | 2026-12-18 | ✅ Opened |
+| 1 | [hannover.de – Yellow bin](https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Service-2022/Aha-f%C3%BChrt-Gelbe-Tonne-ein) | City and Region of Hannover | 2026-12-21 | ✅ Opened |
+| 2 | [hannover.de – Yellow bag](https://www.hannover.de/Leben-in-der-Region-Hannover/Umwelt-Nachhaltigkeit/Abfall-Bodenschutz/Abfallentsorgung-und-%C3%BCberwachung/Entsorgung-von-Leichtverpackungen-Gelber-Sack) | City and Region of Hannover | 2026-12-21 | ✅ Opened |
+| 3 | [hannover.de](https://www.hannover.de/Service/Presse-Medien/Hannover.de/Aktuelles/Service-2025/Gelbe-Tonne,-Rest%C2%ADm%C3%BCll%C2%ADtonne-und-Alt%C2%ADpapier%C2%ADtonne) | City and Region of Hannover | 2026-12-21 | ✅ Opened |
+| 4 | [aha – Glass](https://www.aha-region.de/abfaelle-und-wertstoffe/altglas) | aha – Region Hannover waste management | 2026-12-21 | ✅ Opened |
+| 5 | [aha – Bulky waste collection](https://www.aha-region.de/abfaelle-und-wertstoffe/sperrabfaelle/sperrabfallabholung) | aha – Region Hannover waste management | 2026-12-21 | ✅ Opened |
+| 6 | [aha-region.de](https://www.aha-region.de/) | aha – Region Hannover waste management | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

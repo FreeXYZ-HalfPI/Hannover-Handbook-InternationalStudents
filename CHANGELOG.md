@@ -5,6 +5,13 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## Unreleased — check of 2026-12-21 (next: 1.5.1, PATCH)
+
+- Links re-checked and source access dates refreshed (397 links answered 200).
+- The German foreign-office sites (`auswaertiges-amt.de` and `*.diplo.de`) answer the automatic check with a bot challenge but open in a browser; added to `tools/link-allowlist.txt`.
+- `ROADMAP.md` status table brought up to date.
+- Check and ideas report: [reports/2026-12-21-check-and-ideas.md](reports/2026-12-21-check-and-ideas.md).
+
 ## 2026-12-18 — v1.5.0: map of Hannover for students
 
 Version **1.5.0** (MINOR: a new page; existing page numbers are unchanged).

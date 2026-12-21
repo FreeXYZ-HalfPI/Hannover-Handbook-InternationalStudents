@@ -19,7 +19,7 @@
 > This page is general information, not legal advice. Visa procedures differ between German missions and change often; your mission's website is always authoritative.
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 8 — Information by Nationality](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-24 · **Section:** [Section 8 — Information by Nationality](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -82,17 +82,17 @@ Every link on this page was checked on the access date; the result is in the las
 |----|----|----|----|----|
 | 1 | [Federal Foreign Office – Visa requirements](https://www.auswaertiges-amt.de/en/visa-service/-/231148) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
 | 2 | [Federal Foreign Office – German missions abroad](https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/deutsche-auslandsvertretungen/03-webseitenav) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
-| 3 | [Consular Services Portal](https://digital.diplo.de/visa) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
+| 3 | [Consular Services Portal](https://digital.diplo.de/visa) | Federal Foreign Office (German mission) | 2026-12-21 | ✅ Opened |
 | 4 | [German Embassy San José – Student visa information (PDF)](https://san-jose.diplo.de/resource/blob/1540562/fddac503242f24102b78bf7523dd7aba/merkblatt-studium-data.pdf) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
-| 5 | [TUM – APS overview](https://www.tum.de/studium/bewerbung/infoportal-bewerbung/aps) | tum.de | 2026-12-18 | ✅ Opened |
-| 6 | [University of Saarland – APS](https://www.uni-saarland.de/studieren/international/infos/aps.html) | uni-saarland.de | 2026-12-18 | ✅ Opened |
-| 7 | [aps.org.cn](https://www.aps.org.cn/) | APS China (German Embassy / DAAD) | 2026-12-18 | ✅ Opened |
-| 8 | [aps-india.de](https://aps-india.de/) | APS India (German Embassy / DAAD) | 2026-12-18 | ✅ Opened |
+| 5 | [TUM – APS overview](https://www.tum.de/studium/bewerbung/infoportal-bewerbung/aps) | tum.de | 2026-12-21 | ✅ Opened |
+| 6 | [University of Saarland – APS](https://www.uni-saarland.de/studieren/international/infos/aps.html) | uni-saarland.de | 2026-12-21 | ✅ Opened |
+| 7 | [aps.org.cn](https://www.aps.org.cn/) | APS China (German Embassy / DAAD) | 2026-12-21 | ✅ Opened |
+| 8 | [aps-india.de](https://aps-india.de/) | APS India (German Embassy / DAAD) | 2026-12-21 | ✅ Opened |
 | 9 | [vietnam.diplo.de](https://vietnam.diplo.de/) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
-| 10 | [anabin](https://anabin.kmk.org/) | KMK | 2026-12-18 | ✅ Opened |
-| 11 | [uni-assist – Country information](https://www.uni-assist.de/en/tools/info-country-by-country/) | uni-assist | 2026-12-18 | ✅ Opened |
+| 10 | [anabin](https://anabin.kmk.org/) | KMK | 2026-12-21 | ✅ Opened |
+| 11 | [uni-assist – Country information](https://www.uni-assist.de/en/tools/info-country-by-country/) | uni-assist | 2026-12-21 | ✅ Opened |
 | 12 | [German missions in Italy](https://italien.diplo.de/it-de/service/visa-aktuell/2586756-2586756) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
-| 13 | [LUH](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 13 | [LUH](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

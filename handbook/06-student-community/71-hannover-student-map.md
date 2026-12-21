@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-12-18 · **Section:** [Section 6 — Student Community & Engagement](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-18 · **Section:** [Section 6 — Student Community & Engagement](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -107,15 +107,15 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [KroKuS – Offenes Sprachcafé](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Stadtteilzentrum-KroKuS/Erwachsene-Familie/Kurse-und-st%C3%A4ndige-Angebote/Offenes-Sprachcaf%C3%A9) | City of Hannover | 2026-12-18 | ✅ Opened |
-| 2 | [Stadtbibliothek – Gesprächskreis Deutsch](https://www.hannover.de/Leben-in-der-Region-Hannover/Bildung/Bibliotheken-Archive/Stadtbibliothek-Hannover/Veranstaltungen/Gespr%C3%A4chskreis-Deutsch-f%C3%BCr-Migrantinnen-und-Migranten) | City of Hannover | 2026-12-18 | ✅ Opened |
-| 3 | [Freizeitheim Vahrenwald – Sprachcafé](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Freizeitheim-Vahrenwald/Angebote/Offene-Gruppen/Sprachcafe-DaF-f%C3%BCr-Fortgeschrittene) | City of Hannover | 2026-12-18 | ✅ Opened |
-| 4 | [Sprengel Museum – Eintrittspreise](https://www.hannover.de/Kultur-Freizeit/Museen-Ausstellungen/Museumsf%C3%BChrer/Meldungen/Neues-von-den-hannoverschen-Museen/Sprengel-Museum-Neue-Eintrittspreise-ab-1.-September) | City of Hannover | 2026-12-18 | ✅ Opened |
-| 5 | [Kostenlos ins Museum](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Feste-Saisonales/Hannover-kostenlos/B%C3%BCcher,-Bilder,-Busstops/Kostenlos-ins-Museum) | City of Hannover | 2026-12-18 | ✅ Opened |
-| 6 | [Landesmuseum – further visitor information](https://www.landesmuseum-hannover.de/wp-content/uploads/weitere-informationen-zum-besuch-landesmuseum-hannover.pdf) | Landesmuseum Hannover | 2026-12-18 | ✅ Opened |
-| 7 | [New Town Hall – brochure 2026](https://www.visit-hannover.com/content/download/416900/file/WEB-Brosch%C3%BCre-NeuesRathaus-2026-8Seiten_v01-06-Lektoriert.pdf) | Visit Hannover | 2026-12-18 | ✅ Opened |
-| 8 | [Herrenhausen Gardens – visitor information](https://www.visit-hannover.com/Sehensw%C3%BCrdigkeiten-Stadttouren/Sehensw%C3%BCrdigkeiten/Die-Herrenh%C3%A4user-G%C3%A4rten/Besucher%C2%ADinformationen) | Visit Hannover | 2026-12-18 | ✅ Opened |
-| 9 | [Event calendar](https://www.hannover.de/Veranstaltungskalender) | City of Hannover | 2026-12-18 | ✅ Opened |
+| 1 | [KroKuS – Offenes Sprachcafé](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Stadtteilzentrum-KroKuS/Erwachsene-Familie/Kurse-und-st%C3%A4ndige-Angebote/Offenes-Sprachcaf%C3%A9) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 2 | [Stadtbibliothek – Gesprächskreis Deutsch](https://www.hannover.de/Leben-in-der-Region-Hannover/Bildung/Bibliotheken-Archive/Stadtbibliothek-Hannover/Veranstaltungen/Gespr%C3%A4chskreis-Deutsch-f%C3%BCr-Migrantinnen-und-Migranten) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 3 | [Freizeitheim Vahrenwald – Sprachcafé](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Freizeitheim-Vahrenwald/Angebote/Offene-Gruppen/Sprachcafe-DaF-f%C3%BCr-Fortgeschrittene) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 4 | [Sprengel Museum – Eintrittspreise](https://www.hannover.de/Kultur-Freizeit/Museen-Ausstellungen/Museumsf%C3%BChrer/Meldungen/Neues-von-den-hannoverschen-Museen/Sprengel-Museum-Neue-Eintrittspreise-ab-1.-September) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 5 | [Kostenlos ins Museum](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Feste-Saisonales/Hannover-kostenlos/B%C3%BCcher,-Bilder,-Busstops/Kostenlos-ins-Museum) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 6 | [Landesmuseum – further visitor information](https://www.landesmuseum-hannover.de/wp-content/uploads/weitere-informationen-zum-besuch-landesmuseum-hannover.pdf) | Landesmuseum Hannover | 2026-12-21 | ✅ Opened |
+| 7 | [New Town Hall – brochure 2026](https://www.visit-hannover.com/content/download/416900/file/WEB-Brosch%C3%BCre-NeuesRathaus-2026-8Seiten_v01-06-Lektoriert.pdf) | Visit Hannover | 2026-12-21 | ✅ Opened |
+| 8 | [Herrenhausen Gardens – visitor information](https://www.visit-hannover.com/Sehensw%C3%BCrdigkeiten-Stadttouren/Sehensw%C3%BCrdigkeiten/Die-Herrenh%C3%A4user-G%C3%A4rten/Besucher%C2%ADinformationen) | Visit Hannover | 2026-12-21 | ✅ Opened |
+| 9 | [Event calendar](https://www.hannover.de/Veranstaltungskalender) | City of Hannover | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 
