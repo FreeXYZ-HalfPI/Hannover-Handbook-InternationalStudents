@@ -116,6 +116,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 7 | [New Town Hall – brochure 2026](https://www.visit-hannover.com/content/download/416900/file/WEB-Brosch%C3%BCre-NeuesRathaus-2026-8Seiten_v01-06-Lektoriert.pdf) | Visit Hannover | 2026-12-21 | ✅ Opened |
 | 8 | [Herrenhausen Gardens – visitor information](https://www.visit-hannover.com/Sehensw%C3%BCrdigkeiten-Stadttouren/Sehensw%C3%BCrdigkeiten/Die-Herrenh%C3%A4user-G%C3%A4rten/Besucher%C2%ADinformationen) | Visit Hannover | 2026-12-21 | ✅ Opened |
 | 9 | [Event calendar](https://www.hannover.de/Veranstaltungskalender) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 10 | [Freizeitheime and Stadtteilzentren](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren) | City of Hannover | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 
