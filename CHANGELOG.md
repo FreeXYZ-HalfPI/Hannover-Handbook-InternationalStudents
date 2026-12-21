@@ -5,7 +5,9 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
-## Unreleased — check of 2026-12-21 (next: 1.5.1, PATCH)
+## 2026-12-21 — v1.5.1: link check and roadmap status
+
+Version **1.5.1** (PATCH).
 
 - Links re-checked and source access dates refreshed (397 links answered 200).
 - The German foreign-office sites (`auswaertiges-amt.de` and `*.diplo.de`) answer the automatic check with a bot challenge but open in a browser; added to `tools/link-allowlist.txt`.
@@ -51,6 +53,7 @@ PATCH release (fixes and maintenance only). Everything was re-checked: both site
 
 | Version | Date | Bump | What it contained |
 |---|---|---|---|
+| **v1.5.1** | 2026-12-21 | PATCH | Link check, foreign-office hosts allowlisted, ROADMAP status, ideas report |
 | **v1.5.0** | 2026-12-18 | MINOR | Page 71: map of Hannover for students (free and cheap places, language cafés, Google Maps links) |
 | **v1.4.1** | 2026-12-18 | PATCH | Mobile layout fixes (footer, section cards, news page) |
 | **v1.4.0** | 2026-12-18 | MINOR | Compact search results like the Persian handbook (includes v1.3.1) |

@@ -12,9 +12,9 @@ A practical, step-by-step handbook in English for **international students from 
 
 🌍 **Rules for your nationality:** [Section 8](handbook/08-by-nationality/README.md)
 
-🔖 **Current version:** 1.5.0 (see [Versioning](CONTRIBUTING.md#versioning-semantic-versioning-200))
+🔖 **Current version:** 1.5.1 (see [Versioning](CONTRIBUTING.md#versioning-semantic-versioning-200))
 
-🏷️ **Latest release (PDF):** [v1.2.0](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases/latest)
+🏷️ **Latest release (PDF):** [v1.5.0](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases/latest)
 
 📄 **PDF:** [pdf/Hannover-Handbook-International-Students.pdf](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/releases/latest/download/Hannover-Handbook-International-Students.pdf)
 
