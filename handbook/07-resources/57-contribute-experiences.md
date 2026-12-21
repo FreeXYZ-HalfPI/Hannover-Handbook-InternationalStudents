@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-24 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -62,7 +62,7 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [GitHub issues](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/issues) | github.com | 2026-12-18 | ✅ Opened |
+| 1 | [GitHub issues](https://github.com/FreeXYZ-HalfPI/Hannover-Handbook-InternationalStudents/issues) | github.com | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

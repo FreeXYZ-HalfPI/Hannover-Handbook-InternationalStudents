@@ -17,12 +17,11 @@ This page says what the handbook is for, what we want it to reach and where we a
 
 | Measure | Status |
 |---|---|
-| Content pages | 68 |
-| Content size | about 67,000 words |
-| External links checked | 342; 321 answered 200 |
-| Links with a problem | 6 blocked or failing: `esn.org`, `github.com/signup`, 116117 appointments, Goethe-Institut, TestDaF (HTTP 500), LinkedIn |
-| Links that only look broken | 15 `gesetze-im-internet.de` addresses did not answer from the check machine but open in a browser |
-| Open ⚠️ items | 56 on 33 pages, tracked in issues #2 to #34 |
+| Content pages | 71 |
+| Content size | about 70,000 words |
+| External links checked | 419; 397 answered 200 |
+| Links with a problem | 22 do not answer the automatic check: German foreign-office sites (bot challenge, open in a browser), DAAD and Study in Germany (maintenance on 2026-12-21, answer later), and allowlisted sites such as LinkedIn and `github.com/signup` |
+| Open ⚠️ items | about 65 on 36 pages (counted from the page text on 2026-12-21; issues #2 to #34) |
 | Automatic link check | every Monday with GitHub Actions; result in issue #1 |
 | Website | live; rebuilt on every change |
 

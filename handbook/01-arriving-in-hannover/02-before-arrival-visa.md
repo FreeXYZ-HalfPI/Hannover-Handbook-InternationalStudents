@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-11-15 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-11-15 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -76,15 +76,15 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [LUH – Entry and Residence](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 1 | [LUH – Entry and Residence](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 2 | [Federal Foreign Office – German missions abroad](https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/deutsche-auslandsvertretungen/03-webseitenav) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
-| 3 | [Federal Foreign Office – Visa Navigator](https://digital.diplo.de/navigator/en/visa) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
-| 4 | [Consular Services Portal](https://digital.diplo.de/visa) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
+| 3 | [Federal Foreign Office – Visa Navigator](https://digital.diplo.de/navigator/en/visa) | Federal Foreign Office (German mission) | 2026-12-21 | ✅ Opened |
+| 4 | [Consular Services Portal](https://digital.diplo.de/visa) | Federal Foreign Office (German mission) | 2026-12-21 | ✅ Opened |
 | 5 | [Federal Foreign Office (German Embassy Managua) – Blocked account](https://managua.diplo.de/ni-de/service/05-visaeinreise/sperrkonto-2163974) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
 | 6 | [German missions in Italy – Visa news](https://italien.diplo.de/it-de/service/visa-aktuell/2586756-2586756) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
 | 7 | [German Embassy San José – Merkblatt Studium (PDF)](https://san-jose.diplo.de/resource/blob/1540562/fddac503242f24102b78bf7523dd7aba/merkblatt-studium-data.pdf) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
-| 8 | [EasyStartLUH](https://go.lu-h.de/EasyStartLUH) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
-| 9 | [LUH](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/internationale-erstsemesterstudierende) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
+| 8 | [EasyStartLUH](https://go.lu-h.de/EasyStartLUH) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 9 | [LUH](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/internationale-erstsemesterstudierende) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 10 | [German Embassy Tehran – Merkblatt Studium](https://teheran.diplo.de/ir-de/02-service/merkblatt-studium-2492580) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
 | 11 | [Federal Foreign Office – Blocked account (German Embassy Luxembourg)](https://luxemburg.diplo.de/lu-de/service/2126802-2126802) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
 

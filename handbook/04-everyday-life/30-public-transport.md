@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-11-10 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-11-10 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -62,13 +62,13 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-12-18 | ✅ Opened |
-| 2 | [AStA – Semester ticket hardship fund rules (PDF)](https://staff.asta-hannover.de/beta/assets/SemTicketAusfall_Ordnung.pdf) | AStA Hannover | 2026-12-18 | ✅ Opened |
-| 3 | [AStA – Semester ticket (English)](https://www.asta-hannover.de/en/semester-ticket) | AStA Hannover | 2026-12-18 | ✅ Opened (the former address returned 404) |
-| 4 | [AStA – Hardship fund portal](https://staff.asta-hannover.de/) | AStA Hannover | 2026-12-18 | ✅ Opened |
-| 5 | [uestra.de](https://www.uestra.de/) | ÜSTRA / GVH | 2026-12-18 | ✅ Opened |
-| 6 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
-| 7 | [AStA – Bike workshop](https://www.asta-hannover.de/angebote-beratung/fahrradwerkstaette) | AStA Hannover | 2026-12-18 | ✅ Opened |
+| 1 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-12-21 | ✅ Opened |
+| 2 | [AStA – Semester ticket hardship fund rules (PDF)](https://staff.asta-hannover.de/beta/assets/SemTicketAusfall_Ordnung.pdf) | AStA Hannover | 2026-12-21 | ✅ Opened |
+| 3 | [AStA – Semester ticket (English)](https://www.asta-hannover.de/en/semester-ticket) | AStA Hannover | 2026-12-21 | ✅ Opened (the former address returned 404) |
+| 4 | [AStA – Hardship fund portal](https://staff.asta-hannover.de/) | AStA Hannover | 2026-12-21 | ✅ Opened |
+| 5 | [uestra.de](https://www.uestra.de/) | ÜSTRA / GVH | 2026-12-21 | ✅ Opened |
+| 6 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 7 | [AStA – Bike workshop](https://www.asta-hannover.de/angebote-beratung/fahrradwerkstaette) | AStA Hannover | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-24 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -56,13 +56,13 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [Your Europe – Roaming](https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm) | European Union | 2026-12-18 | ✅ Opened |
-| 2 | [§ 172 TKG](https://www.gesetze-im-internet.de/tkg_2021/__172.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
-| 3 | [Bundesnetzagentur – ID procedures for prepaid](https://www.bundesnetzagentur.de/tkg-identverfahren.html) | Federal Network Agency | 2026-12-18 | ✅ Opened |
-| 4 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
-| 5 | [LUH – Housing](https://www.uni-hannover.de/en/universitaet/campus-und-stadt/housing) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
-| 6 | [luis.uni-hannover.de](https://www.luis.uni-hannover.de/) | Leibniz University Hannover | 2026-12-18 | ✅ Opened |
-| 7 | [Bundesnetzagentur – consumer information](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html) | Federal Network Agency | 2026-12-18 | ✅ Opened |
+| 1 | [Your Europe – Roaming](https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm) | European Union | 2026-12-21 | ✅ Opened |
+| 2 | [§ 172 TKG](https://www.gesetze-im-internet.de/tkg_2021/__172.html) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
+| 3 | [Bundesnetzagentur – ID procedures for prepaid](https://www.bundesnetzagentur.de/tkg-identverfahren.html) | Federal Network Agency | 2026-12-21 | ✅ Opened |
+| 4 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 5 | [LUH – Housing](https://www.uni-hannover.de/en/universitaet/campus-und-stadt/housing) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 6 | [luis.uni-hannover.de](https://www.luis.uni-hannover.de/) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 7 | [Bundesnetzagentur – consumer information](https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html) | Federal Network Agency | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

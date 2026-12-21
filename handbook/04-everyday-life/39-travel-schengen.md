@@ -19,7 +19,7 @@
 > This page is general information, not legal advice. Check that your passport and residence card are valid before travelling.
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-18 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-10-24 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -61,11 +61,11 @@ Every link on this page was checked on the access date; the result is in the las
 |----|----|----|----|----|
 | 1 | [Federal Foreign Office – Schengen Agreement](https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/schengen-207786) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
 | 2 | [Federal Foreign Office – Calculating the length of stay](https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/39-berechnung-aufenthaltsdauer/606614) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
-| 3 | [European Commission – Short-stay calculator](https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en) | European Union | 2026-12-18 | ✅ Opened |
+| 3 | [European Commission – Short-stay calculator](https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en) | European Union | 2026-12-21 | ✅ Opened |
 | 4 | [Federal Foreign Office – Visa for Germany](https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/606772-606772) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
-| 5 | [European Union – EES](https://travel-europe.europa.eu/en/ees) | European Union | 2026-12-18 | ✅ Opened |
-| 6 | [City of Wiesbaden](https://www.wiesbaden.de/vv/produkte/33/Verlust-Aufenthaltstitel-Reiseausweis) | wiesbaden.de — unofficial / secondary source | 2026-12-18 | ✅ Opened |
-| 7 | [§ 51 AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__51.html) | Federal Ministry of Justice (law text) | 2026-12-18 | ✅ Opened |
+| 5 | [European Union – EES](https://travel-europe.europa.eu/en/ees) | European Union | 2026-12-21 | ✅ Opened |
+| 6 | [City of Wiesbaden](https://www.wiesbaden.de/vv/produkte/33/Verlust-Aufenthaltstitel-Reiseausweis) | wiesbaden.de — unofficial / secondary source | 2026-12-21 | ✅ Opened |
+| 7 | [§ 51 AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__51.html) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
 | 8 | [auswaertiges-amt.de](https://www.auswaertiges-amt.de/) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
