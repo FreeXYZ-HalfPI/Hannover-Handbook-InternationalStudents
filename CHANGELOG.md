@@ -5,6 +5,15 @@ To stay informed: check this page, click **Watch** on GitHub (or Watch → Custo
 > [!CAUTION]
 > This handbook is guidance based on students' experience and may be out of date. ISL accepts no responsibility for its currency.
 
+## 2026-12-29 — Unreleased: urgent corrections for 2027
+
+- **Exam registration** (pages 18, 65): the old "15–31 May" and "mid to 30 November" were wrong. Now the official dates: 3–16 May and 8–21 November 2027, plus the second exam period and course-related exams.
+- **Semester fee** (pages 3, 12, 13, 23, 30, 56): summer 2027 costs €478.16, due 30 January 2027, with the new payment reference. The winter 2027/28 deadline is 24 July 2027.
+- **Annual calendar** (page 65): Deutschlandstipendium period and Christmas break corrected.
+- **Student health insurance** (pages 7, 56): it ends at the end of the semester in which you turn 30, not on your birthday; TK contributions from 1 January 2027 added.
+- **2027 amounts:** Minijob limit €633 (pages 42, 53) and EU Blue Card salaries (page 46; calculated, ⚠️ official notice still to be confirmed).
+- **Links replaced** because they led to a login or start page: minimum wage (40), pension refund (47), consular protection (64), language cafés (71).
+
 ## 2026-12-21 — v1.5.1: link check and roadmap status
 
 Version **1.5.1** (PATCH).

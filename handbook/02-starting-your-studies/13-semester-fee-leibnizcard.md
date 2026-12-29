@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-26⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 2 — Starting Your Studies](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 2 — Starting Your Studies](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -32,7 +32,7 @@ Every semester you must pay the **semester fee (Semesterbeitrag)** to renew your
 1.  **First semester:** use the payment reference (Verwendungszweck) stated in your admission letter ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)).
 2.  **Later semesters:** log in to the portal with your IdM username and check "My Account Balance" for the amount and reference ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)).
 3.  Transfer the full amount to: Stiftung Gottfried Wilhelm Leibniz Universität Hannover · IBAN: DE51 2505 0000 0151 8129 06 · BIC: NOLADE2HXXX ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)).
-4.  **Payment reference for winter 2026/27:** for 7-digit matriculation numbers "26200" + number + "7"; for 8-digit numbers "2620" + number + "7" ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)). ℹ️ The prefix changes every semester.
+4.  **Payment reference for summer 2027:** for 7-digit matriculation numbers "27100" + number + "7"; for 8-digit numbers "2710" + number + "7" ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)). ℹ️ The prefix changes every semester.
 5.  It can take up to a week for the payment status to show "Cleared" ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)).
 6.  **Upload your photo** before enrolment at [photo.idm.uni-hannover.de](https://photo.idm.uni-hannover.de/en/students/). The LeibnizCard arrives by post from mid-September (winter) or March (summer), together with your LUH-ID and initial password ([LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist)).
 7.  The card is pre-validated for the first semester; from the second semester you must **re-validate** it at the validation terminals ([LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist)).
@@ -44,11 +44,11 @@ Every semester you must pay the **semester fee (Semesterbeitrag)** to renew your
 
 ## 4. Documents and costs
 
-**Semester fee winter 2026/27: €453.16** ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung))
+**Semester fee summer 2027: €478.16** (winter 2026/27: €453.16) ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung))
 
 | Component | Amount (€) |
 |----|----|
-| Studentenwerk | 130.00 |
+| Studentenwerk | 155.00 |
 | Deutschlandsemesterticket | 226.80 |
 | Student body (Studierendenschaft) | 15.80 |
 | Bicycle workshop | 1.11 |
@@ -59,7 +59,7 @@ Every semester you must pay the **semester fee (Semesterbeitrag)** to renew your
 
 | Item | Required / possible | Notes | Source |
 |----|----|----|----|
-| Semester fee | Required | Every semester; re-registration deadline for winter 2026/27 was 18 July 2026 | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
+| Semester fee | Required | Every semester; re-registration deadline for summer 2027: **30 January 2027**; for winter 2027/28: 24 July 2027 | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
 | Photo for the card | Required | Before enrolment | [LUH](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) |
 | Long-term study fee (Langzeitstudiengebühr) | Possible | €500 per semester once your "study credit" (Studienguthaben) is used up — usually after 12 semesters for a Bachelor's. Leave semesters, care for children under 14 and care for relatives do not count; part-time study €250. Different calculation for Master's students with a foreign Bachelor's. | [LUH – Study costs](https://www.uni-hannover.de/studium/finanzierung-foerderung/studienkosten) |
 
@@ -76,13 +76,14 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 1 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 | 2 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 3 | [LUH – Study costs](https://www.uni-hannover.de/studium/finanzierung-foerderung/studienkosten) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 4 | [photo.idm.uni-hannover.de](https://photo.idm.uni-hannover.de/en/students/) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 5 | [QIS portal](https://qis.verwaltung.uni-hannover.de/) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 6 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-12-21 | ✅ Opened |
 | 7 | [ServiceCenter](https://www.uni-hannover.de/en/studium/beratung-hilfe/servicecenter) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 8 | [LUH – Semester dates](https://www.uni-hannover.de/en/studium/semestertermine) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

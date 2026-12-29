@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-26⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -29,32 +29,34 @@ All the deadlines and events that come back every year, in one month-by-month ta
 
 ## 3. Steps
 
-1.  The "usually" column is based on the years 2024–2026. ℹ️ Always check the exact date for the current year in the official source of that row.
+1.  The "usually" column is based on the years 2024–2026; dates with a year come from the official semester dates ([LUH – Semester dates](https://www.uni-hannover.de/en/studium/semestertermine)). ℹ️ Always check the exact date for the current year in the official source of that row.
 2.  Deadlines marked 🔴 are **not extended** and missing them has serious consequences. Set a reminder on your phone for them.
 
 | Month | What? | Usually | Page |
 |----|----|----|----|
-| January | 🔴 Pay the summer-semester fee (re-registration / Rückmeldung) | By the end of January or 1 February | [13](../02-starting-your-studies/13-semester-fee-leibnizcard.md) |
+| January | 🔴 Pay the summer-semester fee (re-registration / Rückmeldung) | By the end of January (summer 2027: **30 January 2027**) | [13](../02-starting-your-studies/13-semester-fee-leibnizcard.md) |
 | January | Student elections (Studentischer Rat and other bodies) at [wahl.uni-hannover.de](https://wahl.uni-hannover.de/) | Second half of January | [52](../06-student-community/52-student-representation.md) |
 | January | University ball (Hochschulball) in the Lichthof — tickets on sale in November | Late January | [34](../04-everyday-life/34-sports-culture.md) |
 | February–March | Intensive LLC language courses between semesters; placement test | March | [26](../03-university-services/26-language-centre.md) |
+| March | 🔴 Registration for the second exam period of the winter semester (variant 2) | 1–7 March 2027 | [18](../02-starting-your-studies/18-exams.md) |
 | March | Orientation days and the Ausländerbehörde's online session for new international students | Late March | [22](../03-university-services/22-international-office.md) |
 | March | Clocks go forward (summer time) — check the time difference to home | Last Sunday in March | — |
 | 1 April | Summer semester starts; 🔴 download the new semester ticket in RIDE | 1 April | [30](../04-everyday-life/30-public-transport.md) |
 | April | Hannover Messe trade fair (sometimes free tickets for students) | April | [51](../06-student-community/51-events-networking.md) |
-| May | 🔴 Exam registration for the summer semester in QIS | 15–31 May | [18](../02-starting-your-studies/18-exams.md) |
+| April–May | 🔴 Exam registration for the summer semester in QIS | 3–16 May 2027 (exams during the course, VbP: 12–25 April 2027) | [18](../02-starting-your-studies/18-exams.md) |
 | May–June | Stadtradeln cycling challenge and the university sports festival | May–June | [34](../04-everyday-life/34-sports-culture.md) |
-| June–July | 🔴 Pay the winter-semester fee (re-registration / Rückmeldung) | Mid-June to about 18/19 July | [13](../02-starting-your-studies/13-semester-fee-leibnizcard.md) |
-| July–August | Deutschlandstipendium applications | About 1 July to 15 August | [43](../05-work-finance-career/43-scholarships.md) |
+| June–July | 🔴 Pay the winter-semester fee (re-registration / Rückmeldung) | From mid-June; winter 2027/28: by **24 July 2027** | [13](../02-starting-your-studies/13-semester-fee-leibnizcard.md) |
+| August–September | Deutschlandstipendium applications | 2026: 10 August to 30 September. ⚠️ Check the dates for the next round | [43](../05-work-finance-career/43-scholarships.md) |
 | August | Semester-ticket refund from AStA's hardship fund (Semesterticket-Ausfallfonds) | By early or mid-August | [30](../04-everyday-life/30-public-transport.md) |
 | Summer | Heat waves; Maschseefest and free open-air concerts | July–August | [37](../04-everyday-life/37-emergency.md) |
-| September | Registration for the second exam period; winter course schedule in Stud.IP | Mid-September | [18](../02-starting-your-studies/18-exams.md) |
+| August | 🔴 Registration for the second exam period of the summer semester (variant 2) | 23–29 August 2027 | [18](../02-starting-your-studies/18-exams.md) |
+| September | Winter course schedule in Stud.IP | Mid-September | [18](../02-starting-your-studies/18-exams.md) |
 | September | Warntag — nationwide test alert at 11:00 | Second Thursday in September (9 September 2027) | [37](../04-everyday-life/37-emergency.md) |
 | September–October | Orientation days and International Office sessions for new students | Late September and early October | [22](../03-university-services/22-international-office.md) |
 | 1 October | Winter semester starts; 🔴 download the new semester ticket in RIDE | 1 October | [30](../04-everyday-life/30-public-transport.md) |
 | October | Clocks go back (winter time) | Last Sunday in October | — |
-| November | 🔴 Exam registration for the winter semester in QIS | Mid to 30 November | [18](../02-starting-your-studies/18-exams.md) |
-| December–January | Christmas break: no classes, most canteens closed and buildings unheated; TIB libraries usually open | About 21 December to 5 January | [28](../03-university-services/28-mensa.md) |
+| October–November | 🔴 Exam registration for the winter semester in QIS | 8–21 November 2027 (exams during the course, VbP: 18–31 October 2027) | [18](../02-starting-your-studies/18-exams.md) |
+| December–January | Christmas break: no classes, most canteens closed and buildings unheated; TIB libraries usually open | 23 December 2026 to 5 January 2027; next winter 24 December 2027 to 8 January 2028 | [28](../03-university-services/28-mensa.md) |
 
 3.  🌍 **Cultural festivals of student groups** — for example Nowruz (around 20 March) and Yalda night (21 December) celebrated by the [Iranian Student Association (ISL)](https://t.me/hannover_iranian_students) with the International Office — are open to all students; most need registration. → [49. International student groups](../06-student-community/49-international-groups.md)
 
@@ -92,6 +94,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 6 | [Exam information & subject advice](https://www.uni-hannover.de/en/studium/im-studium/pruefungsinfos-fachberatung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 7 | [AStA – Semester ticket](https://www.asta-hannover.de/semesterticket) | AStA Hannover | 2026-12-21 | ✅ Opened |
 | 8 | [BBK – Nationwide warning day](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/bundesweiter-warntag_node.html) | Federal Office of Civil Protection | 2026-12-21 | ✅ Opened |
+| 9 | [LUH – Semester dates](https://www.uni-hannover.de/en/studium/semestertermine) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

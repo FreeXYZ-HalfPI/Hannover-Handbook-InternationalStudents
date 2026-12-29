@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-12-18⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-12-18 · **Section:** [Section 6 — Student Community & Engagement](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 6 — Student Community & Engagement](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -74,10 +74,10 @@ This page is a **simple overview of the city**, not a replacement for Google Map
 11. 🔵 **Freizeitheim Linden** — Neighbourhood centre in Linden: groups, courses and local events — see the programme on the website.
     - **Cost:** Depends on the programme · [Google Maps](https://www.google.com/maps/search/?api=1&query=Freizeitheim+Linden+Hannover)
 
-12. 🔵 **Freizeitheim Vahrenwald — language café** — German language café: advanced level Wednesdays 11:30–13:30, beginners Thursdays; register by e-mail. Address: Vahrenwalder Str. 92.
+12. 🔵 **Freizeitheim Vahrenwald — language café** — German language café: advanced level Wednesdays 11:30–13:30, beginners Thursdays; register by e-mail. ⚠️ These are the 2026 times; ask for the 2027 ones. Address: Vahrenwalder Str. 92.
     - **Cost:** Free (per the city's event calendar) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Freizeitheim+Vahrenwald+Hannover+Vahrenwalder+Stra%C3%9Fe+92)
 
-13. 🔵 **KroKuS (Kronsberg) — open language café** — Open language café (Offenes Sprachcafé) Wednesdays 15:30–17:00, no registration; not on public holidays or during school holidays. Address: Thie 6.
+13. 🔵 **KroKuS (Kronsberg) — open language café** — Open language café (Offenes Sprachcafé) Wednesdays 15:30–17:00, no registration; not on public holidays or during school holidays. ⚠️ These are the 2026 times; ask for the 2027 ones. Address: Thie 6.
     - **Cost:** Free · [Google Maps](https://www.google.com/maps/search/?api=1&query=KroKuS+Stadtteilzentrum+Thie+6+Hannover)
 
 ℹ️ A "language café" (Sprachcafé) is a free or cheap place to practise spoken German with locals and other learners; your German does not have to be good.
@@ -107,9 +107,9 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [KroKuS – Offenes Sprachcafé](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Stadtteilzentrum-KroKuS/Erwachsene-Familie/Kurse-und-st%C3%A4ndige-Angebote/Offenes-Sprachcaf%C3%A9) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 1 | [Stadtteilzentrum KroKuS](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Stadtteilzentrum-KroKuS) | City of Hannover | 2026-12-29 | ✅ Opened (venue page; the old language café page now asks for a login) |
 | 2 | [Stadtbibliothek – Gesprächskreis Deutsch](https://www.hannover.de/Leben-in-der-Region-Hannover/Bildung/Bibliotheken-Archive/Stadtbibliothek-Hannover/Veranstaltungen/Gespr%C3%A4chskreis-Deutsch-f%C3%BCr-Migrantinnen-und-Migranten) | City of Hannover | 2026-12-21 | ✅ Opened |
-| 3 | [Freizeitheim Vahrenwald – Sprachcafé](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Freizeitheim-Vahrenwald/Angebote/Offene-Gruppen/Sprachcafe-DaF-f%C3%BCr-Fortgeschrittene) | City of Hannover | 2026-12-21 | ✅ Opened |
+| 3 | [Freizeitheim Vahrenwald – Offene Gruppen](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/Freizeitheim-Vahrenwald/Begegnungen-Offene-Gruppen) | City of Hannover | 2026-12-29 | ✅ Opened (venue page; the old language café page now asks for a login) |
 | 4 | [Sprengel Museum – Eintrittspreise](https://www.hannover.de/Kultur-Freizeit/Museen-Ausstellungen/Museumsf%C3%BChrer/Meldungen/Neues-von-den-hannoverschen-Museen/Sprengel-Museum-Neue-Eintrittspreise-ab-1.-September) | City of Hannover | 2026-12-21 | ✅ Opened |
 | 5 | [Kostenlos ins Museum](https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Feste-Saisonales/Hannover-kostenlos/B%C3%BCcher,-Bilder,-Busstops/Kostenlos-ins-Museum) | City of Hannover | 2026-12-21 | ✅ Opened |
 | 6 | [Landesmuseum – further visitor information](https://www.landesmuseum-hannover.de/wp-content/uploads/weitere-informationen-zum-besuch-landesmuseum-hannover.pdf) | Landesmuseum Hannover | 2026-12-21 | ✅ Opened |

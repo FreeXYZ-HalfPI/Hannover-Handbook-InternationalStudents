@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-11-10⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-11-10 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 4 — Everyday Life in Hannover](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -45,7 +45,7 @@ With the semester ticket (Deutschlandsemesterticket), paid with your semester fe
 
 | Item | Required / possible | Notes | Source |
 |----|----|----|----|
-| Deutschlandsemesterticket | Required | €226.80, part of the winter 2026/27 semester fee | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
+| Deutschlandsemesterticket | Required | €226.80, part of the semester fee (winter 2026/27 and summer 2027) | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
 | Long-distance train ticket | Possible | Bought separately | [AStA](https://www.asta-hannover.de/semesterticket) |
 | Refund documents | Possible | Learning Agreement or internship proof | [AStA](https://www.asta-hannover.de/en/semester-ticket/refunds-exemptions) |
 
@@ -67,7 +67,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 3 | [AStA – Semester ticket (English)](https://www.asta-hannover.de/en/semester-ticket) | AStA Hannover | 2026-12-21 | ✅ Opened (the former address returned 404) |
 | 4 | [AStA – Hardship fund portal](https://staff.asta-hannover.de/) | AStA Hannover | 2026-12-21 | ✅ Opened |
 | 5 | [uestra.de](https://www.uestra.de/) | ÜSTRA / GVH | 2026-12-21 | ✅ Opened |
-| 6 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 6 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 | 7 | [AStA – Bike workshop](https://www.asta-hannover.de/angebote-beratung/fahrradwerkstaette) | AStA Hannover | 2026-12-21 | ✅ Opened |
 | 8 | [AStA – Semester ticket refunds and exemptions](https://www.asta-hannover.de/en/semester-ticket/refunds-exemptions) | AStA Hannover | 2026-12-21 | ✅ Opened |
 

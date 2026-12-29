@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-11-15⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -19,7 +19,7 @@
 > This page is general information, not legal or tax advice. Work rules for non-EU students depend on your residence permit; check with the Ausländerbehörde before starting a job.
 
 > [!TIP]
-> **Last reviewed:** 2026-11-15 · **Section:** [Section 5 — Work, Finance & Career](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 5 — Work, Finance & Career](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -42,7 +42,7 @@ This page explains the types of student jobs (HiWi, Werkstudent, Minijob) and th
     - **HiWi (studentische Hilfskraft):** student assistant at a university institute; ads on institute websites and the [university job page](https://www.uni-hannover.de/en/universitaet/stellenangebote-arbeit-an-der-uni).
     - **Werkstudent:** subject-related work at companies, usually at most 20 hours per week during the semester.
     - **Minijob:** earnings up to **€603 per month** in 2026 (€7,236 per year); **from 1 January 2027: €633 per month (€7,596 per year)**, because the minimum wage rises to €14.60 ([Deutsche Rentenversicherung – Minijob limit 2027](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261209_minijob_grenze_erhoeht)) ([Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/W/werkstudentenprivileg.html); [Minijob-Zentrale](https://www.minijob-zentrale.de/DE/die-minijobs/minijob-mit-verdienstgrenze)).
-7.  **Minimum wage:** €13.90 per hour in 2026, €14.60 from 1 January 2027 ([Federal Government – Minimum wage](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2365658)). This applies to everyone regardless of nationality.
+7.  **Minimum wage:** €13.90 per hour in 2026, €14.60 from 1 January 2027 ([Federal Government – Minimum wage](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010)). This applies to everyone regardless of nationality.
 8.  **Social security number (Sozialversicherungsnummer):** issued automatically and free of charge with your first job subject to social insurance ([Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2024/240312-versicherungsnummernachweis)).
 9.  **Work is not enough to finance your studies:** the Ausländerbehörde expects your livelihood to be secured independently of a job. ℹ️
 10. **Tax, insurance and payslips** → [42. Tax and payslips](42-tax-payslip.md)
@@ -76,7 +76,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 4 | [university job page](https://www.uni-hannover.de/en/universitaet/stellenangebote-arbeit-an-der-uni) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 5 | [Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/W/werkstudentenprivileg.html) | Deutsche Rentenversicherung | 2026-12-21 | ✅ Opened |
 | 6 | [Minijob-Zentrale – Minijob with earnings limit](https://www.minijob-zentrale.de/DE/die-minijobs/minijob-mit-verdienstgrenze) | Minijob-Zentrale (German pension insurance) | 2026-12-21 | ✅ Opened (states €603 per month and €7,236 per year) |
-| 7 | [Federal Government – Minimum wage](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2365658) | Federal Government | 2026-12-21 | ✅ Opened |
+| 7 | [Federal Government – Minimum wage](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010) | Federal Government | 2026-12-29 | ✅ Opened (states €14.60 from 1 January 2027) |
 | 8 | [Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2024/240312-versicherungsnummernachweis) | Deutsche Rentenversicherung | 2026-12-21 | ✅ Opened |
 | 9 | [AStA](https://www.asta-hannover.de/angebote-beratung/internationale-studierende) | AStA Hannover | 2026-12-21 | ✅ Opened |
 | 10 | [Faire Mobilität](https://www.faire-mobilitaet.de/en) | faire-mobilitaet.de | 2026-12-21 | ✅ Opened |

@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-24⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 5 — Work, Finance & Career](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 5 — Work, Finance & Career](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -36,7 +36,7 @@ Finishing your studies or leaving Germany has its own paperwork. If it is not do
 6.  **University:** de-registration (Exmatrikulation) and returning library items. → [19. Leave and withdrawal](../02-starting-your-studies/19-leave-change-withdrawal.md)
 7.  **Bank account and tax:** close the account after the last bills are paid and check a tax return for your final year to reclaim overpaid tax. → [6. Bank account](../01-arriving-in-hannover/06-bank-account.md), [42. Tax](42-tax-payslip.md)
 8.  **Blocked account:** close it with your provider once you no longer need it; any remaining balance is paid out. ℹ️
-9.  🌍 **Pension contributions refund:** non-EU citizens who leave Germany permanently can usually apply for a refund of their own pension contributions after **24 months** outside Germany — **not** if you are from a country with a social security agreement that counts German periods (e.g. USA, Canada, India, Japan, Korea, Türkiye) or an EU/EEA country ([Deutsche Rentenversicherung – Refund of contributions (German)](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Beitragserstattung/beitragserstattung_node.html)). ⚠️ Check your case with the DRV.
+9.  🌍 **Pension contributions refund:** non-EU citizens who leave Germany permanently can usually apply for a refund of their own pension contributions after **24 months** outside Germany — **not** if you are from a country with a social security agreement that counts German periods (e.g. USA, Canada, India, Japan, Korea, Türkiye) or an EU/EEA country ([Deutsche Rentenversicherung – Refund of contributions (German)](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Wissenswertes-zur-Rente/FAQs/International/Erstattung.html)). ⚠️ Check your case with the DRV.
 10. **If you want to stay in Germany** → [46. After graduation](46-after-graduation.md)
 
 ## 4. Documents and costs
@@ -63,7 +63,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 2 | [hannover.gov.de – Deregistration](https://hannover.gov.de/buergerservice/dienstleistungen/abmeldung-einer-wohnung-wegzug-aus-hannover-900000020-0.html?myMedium=1) | City of Hannover | 2026-12-21 | ✅ Opened |
 | 3 | [Rundfunkbeitrag – Deregister](https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/formulare/abmelden) | ARD ZDF Deutschlandradio Beitragsservice | 2026-12-21 | ✅ Opened |
 | 4 | [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879) | Verbraucherzentrale | 2026-12-21 | ✅ Opened |
-| 5 | [Deutsche Rentenversicherung – Refund of contributions (German)](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Beitragserstattung/beitragserstattung_node.html) | Deutsche Rentenversicherung | 2026-12-21 | ✅ Opened |
+| 5 | [Deutsche Rentenversicherung – Refund of contributions (German)](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Wissenswertes-zur-Rente/FAQs/International/Erstattung.html) | Deutsche Rentenversicherung | 2026-12-29 | ✅ Opened |
 | 6 | [rundfunkbeitrag.de](https://www.rundfunkbeitrag.de/) | ARD ZDF Deutschlandradio Beitragsservice | 2026-12-21 | ✅ Opened |
 | 7 | [deutsche-rentenversicherung.de](https://www.deutsche-rentenversicherung.de/) | Deutsche Rentenversicherung | 2026-12-21 | ✅ Opened |
 
