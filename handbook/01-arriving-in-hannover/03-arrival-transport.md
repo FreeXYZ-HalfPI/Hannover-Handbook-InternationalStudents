@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-26⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 1 — Arriving in Hannover & First Steps](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -43,7 +43,7 @@ How to get from the airport or station to your accommodation and the university,
 | Item | Required / possible | Notes | Source |
 |----|----|----|----|
 | GVH single ticket | Possible | Only before the semester ticket is valid; airport in zone B | [ÜSTRA](https://www.uestra.de/en/tickets-prices/tickets-and-subscriptions/) |
-| Deutschlandsemesterticket | Required (part of the semester fee) | €226.80 of the winter 2026/27 semester fee | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
+| Deutschlandsemesterticket | Required (part of the semester fee) | €226.80 of the semester fee (winter 2026/27 and summer 2027) | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
 | Temporary accommodation | Possible | Hostel etc. | [Studentenwerk](https://www.studentenwerk-hannover.de/en/wohnen/wohnungssuche) |
 | Cash declaration to customs | Possible | Only for €10,000 or more when entering from outside the EU; free | [Zoll](https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/Cash/cash_node.html) |
 
@@ -68,7 +68,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 8 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 9 | [Studentenwerk – Housing search](https://www.studentenwerk-hannover.de/en/wohnen/wohnungssuche) | Studentenwerk Hannover | 2026-12-21 | ✅ Opened |
 | 10 | [Zoll – Cash](https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/Cash/cash_node.html) | German Customs | 2026-12-21 | ✅ Opened |
-| 11 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 11 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 | 12 | [uestra.de](https://www.uestra.de/) | ÜSTRA / GVH | 2026-12-21 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)

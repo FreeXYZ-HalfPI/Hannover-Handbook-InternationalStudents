@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-24⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,11 +16,11 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 3 — University Services](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 3 — University Services](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
-**Studentenwerk Hannover** is an organisation independent of the university that runs halls of residence, canteens, social counselling and BAföG. Part of your semester fee (€130) goes to it ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)).
+**Studentenwerk Hannover** is an organisation independent of the university that runs halls of residence, canteens, social counselling and BAföG. Part of your semester fee (€155 from summer 2027) goes to it ([LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)).
 
 ## 2. Who needs this?
 
@@ -38,7 +38,7 @@
 
 | Item | Required / possible | Notes | Source |
 |----|----|----|----|
-| Studentenwerk contribution | Required | €130 per semester, part of the semester fee | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
+| Studentenwerk contribution | Required | €155 per semester from summer 2027 (winter 2026/27: €130), part of the semester fee | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) |
 | Enrolment certificate | Possible | For halls and some services | [LUH – Housing](https://www.uni-hannover.de/en/universitaet/campus-und-stadt/housing) |
 
 ## 5. Responsible office
@@ -54,7 +54,7 @@ Every link on this page was checked on the access date; the result is in the las
 
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
-| 1 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 1 | [LUH – Re-registration](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 | 2 | [LUH – Housing](https://www.uni-hannover.de/en/universitaet/campus-und-stadt/housing) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 3 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 4 | [stwh-portal.de](https://stwh-portal.de/terminreservierung-soziales/) | Studentenwerk Hannover | 2026-12-21 | ✅ Opened |

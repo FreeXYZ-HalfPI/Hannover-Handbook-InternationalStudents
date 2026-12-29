@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-26⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 2 — Starting Your Studies](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 2 — Starting Your Studies](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -36,7 +36,7 @@ In Germany you must **register for exams yourself, within a fixed period**. Miss
 5.  **Time management and exam anxiety:** "Lernwerkstatt" workshops at ZQS ([LUH – ZQS](https://www.uni-hannover.de/en/universitaet/organisation/einrichtungen/zentrale-einrichtungen/zqs)) and free psychological counselling at ptb ([ptb](https://www.ptb.uni-hannover.de/en/)). → [25. ZQS](../03-university-services/25-zqs.md), [29. Counselling](../03-university-services/29-counselling.md)
 6.  **Disadvantage compensation (Nachteilsausgleich):** students with a disability or chronic illness can apply for adjusted exam conditions (e.g. extra time). → [27. ChancenVielfalt](../03-university-services/27-chancenvielfalt.md)
 7.  Get the **transcripts** needed for extending your residence permit from the examinations office ([Studentenwerk](https://www.studentenwerk-hannover.de/en/international-students/first-steps-in-germany)).
-8.  **Know the registration periods in advance:** in recent years QIS exam registration usually ran **15–31 May** (summer semester) and **mid to 30 November** (winter semester); the second exam period has its own registration. Check the exact dates every semester in QIS and on your faculty's site. → [65. Annual student calendar](../07-resources/65-annual-calendar.md)
+8.  **Know the registration periods in advance:** QIS exam registration for summer 2027 runs **3–16 May 2027** and for winter 2027/28 **8–21 November 2027**. The second exam period (variant 2) has its own registration: **1–7 March 2027** for winter 2026/27 and **23–29 August 2027** for summer 2027. Exams held during the course (VbP) are registered earlier: 12–25 April 2027 and 18–31 October 2027 ([LUH – Semester dates](https://www.uni-hannover.de/en/studium/semestertermine)). Your faculty or programme determines which variant applies to you. Check the exact dates every semester in QIS and on your faculty's site. → [65. Annual student calendar](../07-resources/65-annual-calendar.md)
 
 ## 4. Documents and costs
 
@@ -66,6 +66,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 5 | [ptb](https://www.ptb.uni-hannover.de/en/) | ptb – psychological counselling | 2026-12-21 | ✅ Opened |
 | 6 | [LUH – ServiceCenter](https://www.uni-hannover.de/en/studium/beratung-hilfe/servicecenter) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 7 | [SG 62](https://www.uni-hannover.de/en/universitaet/organisation/dezernate/dezernat-6/sg-62-examinations-office) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 8 | [LUH – Semester dates](https://www.uni-hannover.de/en/studium/semestertermine) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 

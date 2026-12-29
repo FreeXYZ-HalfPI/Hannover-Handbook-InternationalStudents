@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-24⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-24 · **Section:** [Section 8 — Information by Nationality](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 8 — Information by Nationality](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -32,7 +32,7 @@ Feeling at home matters. This page helps you find your embassy or consulate, pla
 
 1.  Find your country's embassy (usually in Berlin) and any consulate responsible for Lower Saxony in the Federal Foreign Office's list of foreign missions in Germany ([Federal Foreign Office – Missions of other states in Germany](https://www.auswaertiges-amt.de/de/reiseundsicherheit/vertretungen-anderer-staaten)). Several countries have honorary consulates in Hannover; for full consular services (passports) you may need to travel to Berlin, Hamburg or Frankfurt.
 2.  Renew your passport **well before** it expires — your residence permit can only be extended with a valid passport. → [10. Residence permit](../01-arriving-in-hannover/10-residence-permit.md)
-3.  🌍 **EU citizens** whose country has no embassy nearby can get consular help from any other EU member state's embassy ([Your Europe – Consular protection](https://europa.eu/youreurope/citizens/travel/consular-protection/index_en.htm)).
+3.  🌍 **EU citizens** whose country has no embassy nearby can get consular help from any other EU member state's embassy ([Your Europe – Consular protection](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm)).
 
 **Religion**
 
@@ -72,7 +72,7 @@ Every link on this page was checked on the access date; the result is in the las
 | # | Source | Publisher | Accessed | Result |
 |----|----|----|----|----|
 | 1 | [Federal Foreign Office – Missions of other states in Germany](https://www.auswaertiges-amt.de/de/reiseundsicherheit/vertretungen-anderer-staaten) | Federal Foreign Office | 2026-12-18 | ✅ Opened |
-| 2 | [Your Europe – Consular protection](https://europa.eu/youreurope/citizens/travel/consular-protection/index_en.htm) | European Union | 2026-12-21 | ✅ Opened |
+| 2 | [Your Europe – Consular protection](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm) | European Union | 2026-12-29 | ✅ Opened |
 | 3 | [Basic Law – Article 4](https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html#p0026) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
 | 4 | [LUH – Student associations](https://www.uni-hannover.de/en/studium/im-studium/campusleben-und-engagement/gruppen-selbstverwaltung/studentische-vereinigungen) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 5 | [hannover.de – Living in the Hannover region](https://www.hannover.de/Leben-in-der-Region-Hannover) | City and Region of Hannover | 2026-12-21 | ✅ Opened |

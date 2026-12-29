@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-26⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -106,7 +106,7 @@ German administrative and university terms you will see in letters, forms and we
 |----|----|----|
 | HiWi (studentische Hilfskraft) | Student assistant | [40. Student jobs](../05-work-finance-career/40-student-jobs.md) |
 | Werkstudent | Working student | [40. Student jobs](../05-work-finance-career/40-student-jobs.md) |
-| Minijob | Job paying up to €603 per month (2026) | [40. Student jobs](../05-work-finance-career/40-student-jobs.md) |
+| Minijob | Job paying up to €633 per month (from 1 January 2027; 2026: €603) | [40. Student jobs](../05-work-finance-career/40-student-jobs.md) |
 | Lebenslauf / Anschreiben | CV / cover letter | [41. Job search and CV](../05-work-finance-career/41-job-search-cv.md) |
 | Grundfreibetrag | Basic tax-free allowance | [42. Tax and payslips](../05-work-finance-career/42-tax-payslip.md) |
 | Steuererklärung | Tax return | [42. Tax and payslips](../05-work-finance-career/42-tax-payslip.md) |

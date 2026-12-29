@@ -6,7 +6,7 @@
 >
 > **Rules, amounts, deadlines and procedures can change at any time without notice.** The Iranian Student Association of Leibniz University Hannover (ISL) and the authors of this handbook accept **no responsibility** for the accuracy, completeness or currency of the content, or for the consequences of using it. Check with the responsible official office before you act; it always has the final word.
 >
-> ### 🗓️ This page was last updated: ⁦2026-10-26⁩
+> ### 🗓️ This page was last updated: ⁦2026-12-29⁩
 >
 > Stay informed about changes: [changelog](../../CHANGELOG.md) · click **Watch** on GitHub · [ISL Telegram channel](https://t.me/hannover_iranian_students)
 >
@@ -16,7 +16,7 @@
 <!-- disclaimer:end -->
 
 > [!TIP]
-> **Last reviewed:** 2026-10-26 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
+> **Last reviewed:** 2026-12-29 · **Section:** [Section 7 — Resources & Appendices](README.md) · **Sources accessed:** 2026-12-21 · **Key:** ⚠️ = needs confirmation · ℹ️ = note · 🌍 = depends on your nationality
 
 ## 1. Purpose
 
@@ -36,11 +36,11 @@ Short answers to the questions newcomers ask most, with links to the full pages.
 
 **How much money do I need to show?** For 2026, €992 per month (€11,904 per year), usually in a blocked account ([German missions in Italy](https://italien.diplo.de/it-de/service/visa-aktuell/2586756-2586756)). → [2. Before you arrive](../01-arriving-in-hannover/02-before-arrival-visa.md)
 
-**How much is the semester fee?** €453.16 for winter 2026/27, including the semester ticket ([LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)). → [13. Semester fee](../02-starting-your-studies/13-semester-fee-leibnizcard.md)
+**How much is the semester fee?** €478.16 for summer 2027 (winter 2026/27: €453.16), including the semester ticket ([LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung)). → [13. Semester fee](../02-starting-your-studies/13-semester-fee-leibnizcard.md)
 
 **Are there tuition fees?** No, apart from the semester fee — for both EU and non-EU students. Only if your "study credit" runs out (usually after 12 semesters for a Bachelor's) is a long-term fee of €500 per semester charged ([LUH – Study costs](https://www.uni-hannover.de/studium/finanzierung-foerderung/studienkosten)). → [13. Semester fee](../02-starting-your-studies/13-semester-fee-leibnizcard.md)
 
-**How much is health insurance per month?** About €146–151 for statutory student insurance in 2026 ([BARMER](https://www.barmer.de/unsere-leistungen/beitraege-tarife/krankenversicherung-studierende)). 🌍 EU students with an EHIC may be exempt. → [7. Health insurance](../01-arriving-in-hannover/07-health-insurance.md)
+**How much is health insurance per month?** From 1 January 2027 at TK, for example: €141.16 (under 23, childless) or €148.86 (23 and over, childless) ([TK](https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/versichert-als-studierende/beitrag-studierende-2131472)); other statutory insurers differ slightly. 🌍 EU students with an EHIC may be exempt. → [7. Health insurance](../01-arriving-in-hannover/07-health-insurance.md)
 
 **How much can I work?** 🌍 Non-EU students: 140 working days per year (half days and weekly counting possible); student-assistant jobs at the university don't count. EU students: no residence-law limit ([§ 16b AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html)). → [40. Student jobs](../05-work-finance-career/40-student-jobs.md)
 
@@ -85,7 +85,7 @@ Short answers to the questions newcomers ask most, with links to the full pages.
 
 **I want to invite my parents to visit.** The host signs a Verpflichtungserklärung at the Ausländerbehörde; fee €29 ([City of Hannover](https://hannover.gov.de/buergerservice/dienstleistungen/verpflichtungserklaerung-abgeben-1322-0.html?myMedium=1)). → [11. Family](../01-arriving-in-hannover/11-family-reunification.md)
 
-**I'm turning 30 — what happens to my student health insurance?** Compulsory student insurance ends at the latest at 30 ([§ 5 SGB V](https://www.gesetze-im-internet.de/sgb_5/__5.html)). Ask your insurer early. → [7. Health insurance](../01-arriving-in-hannover/07-health-insurance.md)
+**I'm turning 30 — what happens to my student health insurance?** Compulsory student insurance ends at the end of the semester in which you turn 30; it is extended only for recognised reasons ([§ 190 (9) SGB V](https://www.gesetze-im-internet.de/sgb_5/__190.html), [§ 5 SGB V](https://www.gesetze-im-internet.de/sgb_5/__5.html)). Ask your insurer early. → [7. Health insurance](../01-arriving-in-hannover/07-health-insurance.md)
 
 **I saw the doctor late — can the sick note be backdated?** Only exceptionally, usually by up to three days. → [33. Doctors](../04-everyday-life/33-doctor-pharmacy.md)
 
@@ -110,9 +110,9 @@ Every link on this page was checked on the access date; the result is in the las
 | 3 | [§ 41 AufenthV](https://www.gesetze-im-internet.de/aufenthv/__41.html) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
 | 4 | [LUH – Entry and Residence](https://www.uni-hannover.de/en/universitaet/internationales/wege-nach-hannover/einreise-aufenthalt) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 5 | [German missions in Italy](https://italien.diplo.de/it-de/service/visa-aktuell/2586756-2586756) | Federal Foreign Office (German mission) | 2026-12-18 | ✅ Opened |
-| 6 | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
+| 6 | [LUH](https://www.uni-hannover.de/en/studium/im-studium/organising-your-studies/rueckmeldung) | Leibniz University Hannover | 2026-12-29 | ✅ Opened |
 | 7 | [LUH – Study costs](https://www.uni-hannover.de/studium/finanzierung-foerderung/studienkosten) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
-| 8 | [BARMER](https://www.barmer.de/unsere-leistungen/beitraege-tarife/krankenversicherung-studierende) | BARMER | 2026-12-21 | ✅ Opened |
+| 8 | [TK](https://www.tk.de/techniker/versicherung/gut-versichert-in-jeder-lebenslage/versichert-als-studierende/beitrag-studierende-2131472) | Techniker Krankenkasse | 2026-12-29 | ✅ Opened |
 | 9 | [§ 16b AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
 | 10 | [§ 81 AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__81.html) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
 | 11 | [LUH – Study checklist](https://www.uni-hannover.de/en/studium/im-studium/start-ins-studium/study-checklist) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
@@ -130,6 +130,7 @@ Every link on this page was checked on the access date; the result is in the las
 | 23 | [LUH – Certification office](https://www.uni-hannover.de/universitaet/campus-stadt/beglaubigungsstelle) | Leibniz University Hannover | 2026-12-21 | ✅ Opened |
 | 24 | [City of Hannover](https://hannover.gov.de/buergerservice/dienstleistungen/verpflichtungserklaerung-abgeben-1322-0.html?myMedium=1) | City of Hannover | 2026-12-21 | ✅ Opened |
 | 25 | [§ 5 SGB V](https://www.gesetze-im-internet.de/sgb_5/__5.html) | Federal Ministry of Justice (law text) | 2026-12-21 | ✅ Opened |
+| 26 | [§ 190 (9) SGB V](https://www.gesetze-im-internet.de/sgb_5/__190.html) | Federal Ministry of Justice (law text) | 2026-12-29 | ✅ Opened |
 
 ## 7. Student experiences (unofficial)
 
